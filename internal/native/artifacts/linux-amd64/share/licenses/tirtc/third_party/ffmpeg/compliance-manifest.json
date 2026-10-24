@@ -5,7 +5,7 @@
     "profile_sha256": "bf5a4308b0e8fd168a760da022e949bda0c3654fe03c2efcdf864fb5347b4108",
     "source_tree_sha256": "5ba0a8cd7eb681f81b46166bed91507b100e46de3fa473b8c7ed80fc921c8829"
   },
-  "build_manifest_sha256": "aeb01ef981f27f27c7bd38bdffaac8c4b43219e4d9bec2976e286f9f948929ed",
+  "build_manifest_sha256": "30b16eb61a3c1bfe9e11680e79ca1d934584c8453bf3086da3908d72dc58a59d",
   "delivery_relink_coverage": {
     "runtime_sdk_outputs": [
       "libtirtc_media.so"
@@ -40,7 +40,7 @@
     },
     {
       "path": "build-manifest.json",
-      "sha256": "aeb01ef981f27f27c7bd38bdffaac8c4b43219e4d9bec2976e286f9f948929ed",
+      "sha256": "30b16eb61a3c1bfe9e11680e79ca1d934584c8453bf3086da3908d72dc58a59d",
       "size": 3839
     },
     {
@@ -57,11 +57,6 @@
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/2a4b0dcb0e43c2d5-libopencore-amrnb.a",
       "sha256": "2a4b0dcb0e43c2d57332f98ea8ae3091d820ca61b18eb80eb89e0beb2c6ec91a",
       "size": 364726
-    },
-    {
-      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/323b592a8b630960-libtirtc_third_tencent_xlog.a",
-      "sha256": "323b592a8b630960b52835b68bafd9828d4e6d87e19c8604082124b8135507dd",
-      "size": 322714
     },
     {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/41566d4e62cf957d-libtirtc_third_webrtc_neteq.a",
@@ -114,6 +109,11 @@
       "size": 745160
     },
     {
+      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/94d0a7ce2abe4e0f-libcrypto.a",
+      "sha256": "94d0a7ce2abe4e0fa53d421224969d8f9a63411e4e3d675393c0d4ce6ba2547d",
+      "size": 11031226
+    },
+    {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/95aef8518ae56d2c-libwebrtc-audio-processing-2.a",
       "sha256": "95aef8518ae56d2c0efe934d4a5a26ef2fe3ed4f516daf2847e1ba708f5f70bf",
       "size": 5121936
@@ -134,6 +134,11 @@
       "size": 541660
     },
     {
+      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/c248f0366c18be51-libtirtc_third_tencent_xlog.a",
+      "sha256": "c248f0366c18be51b9d0f288c66e0dce888a5e3294d60c6a1d426d6643020f1a",
+      "size": 322714
+    },
+    {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/c50fcfb78b4f19de-libtirtc_third_tencent_xlog_comm.a",
       "sha256": "c50fcfb78b4f19de8287569c356d2b042b85a9020c7bd6fcb01ed65484f0a2d7",
       "size": 132972
@@ -149,18 +154,13 @@
       "size": 41696
     },
     {
-      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/ec4a5731dc2da032-libcrypto.a",
-      "sha256": "ec4a5731dc2da0322f11d636ec0f00d597fc6ccc26f77b40a6d2150754c9c0b8",
-      "size": 11031226
-    },
-    {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/f299d0beb521834e-libtirtc_runtime_transport.a",
       "sha256": "f299d0beb521834e3aa57f157e056fa584a95a36821236c6e38ec15f1847179a",
       "size": 286726
     },
     {
-      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/fae2187780997cf1-libtirtc_runtime_foundation_logging.a",
-      "sha256": "fae2187780997cf1a74130555df8aedc6501b4730ea9ba80896086575be3b528",
+      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/ffafdc2b44691dff-libtirtc_runtime_foundation_logging.a",
+      "sha256": "ffafdc2b44691dffc1db24e509954f3c3b7f7fce3ec637ddb7901464fd195276",
       "size": 1037386
     },
     {
@@ -180,7 +180,7 @@
     },
     {
       "path": "relink/linux-x64/libtirtc_media.so/recipe.json",
-      "sha256": "bb498671222def30e50198eb961ede9ab5eab6e8c2dd7d26ba33a7e67ff791da",
+      "sha256": "d68332e437b16e7335e2ada9da1bd4fd0c4b369b08712e589aa4b3f5f09c96b4",
       "size": 9689
     },
     {
@@ -204,11 +204,11 @@
   "platform": "linux-x64",
   "relink_outputs": [
     {
-      "baseline_sha256": "ce7693234db9b9b26b4268568b882ad7e8dd99f6d0b7c61a074885bdd7c62c12",
+      "baseline_sha256": "6129cfc92a94484ab08bcfefb932c955bb48e538ebfcabe7d050d910e610966b",
       "input_count": 26,
       "output_name": "libtirtc_media.so",
       "recipe": "relink/linux-x64/libtirtc_media.so/recipe.json",
-      "recipe_sha256": "bb498671222def30e50198eb961ede9ab5eab6e8c2dd7d26ba33a7e67ff791da"
+      "recipe_sha256": "d68332e437b16e7335e2ada9da1bd4fd0c4b369b08712e589aa4b3f5f09c96b4"
     }
   ],
   "schema_version": 2,

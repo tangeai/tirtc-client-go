@@ -24,6 +24,8 @@ go tool tirtc-build build --output dist/bin/app ./cmd/app
 
 生成的程序只从相邻的 `dist/lib/tirtc/` 加载 Native library。分发时保留整个 `dist/`，包括 `dist/share/licenses/tirtc/`。
 
+module 地址、`/v2` import 和 Go Proxy 安装保持。新版本同时在 [同仓 GitHub Releases](https://github.com/tangeai/tirtc-client-go/releases) 提供绑定同一 annotated Tag 的 module ZIP、许可与 SHA-256；准确版本的 Release 在全部附件齐备后公开锁定。受限网络可核验摘要后接入自己的 module 镜像，公开下载不需要本方 PAT。
+
 ## Client 与凭据
 
 RTC 和云存分别创建 client，均在创建时接收 App ID、AK/SK、可写绝对 CacheDir 和可选 Endpoint：
