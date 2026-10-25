@@ -5,7 +5,7 @@
     "profile_sha256": "bf5a4308b0e8fd168a760da022e949bda0c3654fe03c2efcdf864fb5347b4108",
     "source_tree_sha256": "5ba0a8cd7eb681f81b46166bed91507b100e46de3fa473b8c7ed80fc921c8829"
   },
-  "build_manifest_sha256": "30b16eb61a3c1bfe9e11680e79ca1d934584c8453bf3086da3908d72dc58a59d",
+  "build_manifest_sha256": "59c6ea0e71be9d94ad29c85b9778b23b636ff3d581b08da42c8f1d16636beda9",
   "delivery_relink_coverage": {
     "runtime_sdk_outputs": [
       "libtirtc_media.so"
@@ -40,13 +40,18 @@
     },
     {
       "path": "build-manifest.json",
-      "sha256": "30b16eb61a3c1bfe9e11680e79ca1d934584c8453bf3086da3908d72dc58a59d",
+      "sha256": "59c6ea0e71be9d94ad29c85b9778b23b636ff3d581b08da42c8f1d16636beda9",
       "size": 3839
     },
     {
       "path": "relink/README.md",
       "sha256": "6d4bd7b2b76fdd618fd997326a421e660b6643ae3c8d9c1743694d4b76057f02",
       "size": 903
+    },
+    {
+      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/1d892ac6c274b4a9-libtirtc_third_tencent_xlog.a",
+      "sha256": "1d892ac6c274b4a976713c1ccffdd409029a1344ce5a82395926c5f5fda3038e",
+      "size": 322714
     },
     {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/229b9b574bd1bf7e-libtirtc_third_tencent_xlog_boost.a",
@@ -67,6 +72,11 @@
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/4aed97ecfc78622f-libopus.a",
       "sha256": "4aed97ecfc78622fc7675e2aad6278e0ae042e724667f6ec31bb44e68b4e88c3",
       "size": 910822
+    },
+    {
+      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/4f882e511fc8af05-libcrypto.a",
+      "sha256": "4f882e511fc8af05fcaf8ed8982bcdefc17900d5196d79b13d3a3bbeac7528eb",
+      "size": 11031226
     },
     {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/5732ef4ed7605117-libtirtc_third_miniz.a",
@@ -109,11 +119,6 @@
       "size": 745160
     },
     {
-      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/94d0a7ce2abe4e0f-libcrypto.a",
-      "sha256": "94d0a7ce2abe4e0fa53d421224969d8f9a63411e4e3d675393c0d4ce6ba2547d",
-      "size": 11031226
-    },
-    {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/95aef8518ae56d2c-libwebrtc-audio-processing-2.a",
       "sha256": "95aef8518ae56d2c0efe934d4a5a26ef2fe3ed4f516daf2847e1ba708f5f70bf",
       "size": 5121936
@@ -134,11 +139,6 @@
       "size": 541660
     },
     {
-      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/c248f0366c18be51-libtirtc_third_tencent_xlog.a",
-      "sha256": "c248f0366c18be51b9d0f288c66e0dce888a5e3294d60c6a1d426d6643020f1a",
-      "size": 322714
-    },
-    {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/c50fcfb78b4f19de-libtirtc_third_tencent_xlog_comm.a",
       "sha256": "c50fcfb78b4f19de8287569c356d2b042b85a9020c7bd6fcb01ed65484f0a2d7",
       "size": 132972
@@ -149,6 +149,11 @@
       "size": 286432
     },
     {
+      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/dd84976355534990-libtirtc_runtime_foundation_logging.a",
+      "sha256": "dd849763555349909e3c81d1da3da68fad64fc07eaba339f95ac03a29438bfe0",
+      "size": 1037386
+    },
+    {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/e022e7dd6ff077fc-libtirtc_runtime_media_contract.a",
       "sha256": "e022e7dd6ff077fc1efd73017d332e7bc8499e45f12cddde09b643d3bf72c32d",
       "size": 41696
@@ -157,11 +162,6 @@
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/f299d0beb521834e-libtirtc_runtime_transport.a",
       "sha256": "f299d0beb521834e3aa57f157e056fa584a95a36821236c6e38ec15f1847179a",
       "size": 286726
-    },
-    {
-      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/ffafdc2b44691dff-libtirtc_runtime_foundation_logging.a",
-      "sha256": "ffafdc2b44691dffc1db24e509954f3c3b7f7fce3ec637ddb7901464fd195276",
-      "size": 1037386
     },
     {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/library-dirs/229d6fba2e110afd/libTiRTC.a",
@@ -180,7 +180,7 @@
     },
     {
       "path": "relink/linux-x64/libtirtc_media.so/recipe.json",
-      "sha256": "d68332e437b16e7335e2ada9da1bd4fd0c4b369b08712e589aa4b3f5f09c96b4",
+      "sha256": "8428ecda53da8f837b50f2e5439baf37733ecd84b8cf917c20c7308fa06e7b90",
       "size": 9689
     },
     {
@@ -204,11 +204,11 @@
   "platform": "linux-x64",
   "relink_outputs": [
     {
-      "baseline_sha256": "6129cfc92a94484ab08bcfefb932c955bb48e538ebfcabe7d050d910e610966b",
+      "baseline_sha256": "7194fd95678203fb8c45b50c54f38cfb688aad3aaac51fa3172de756ad1ae855",
       "input_count": 26,
       "output_name": "libtirtc_media.so",
       "recipe": "relink/linux-x64/libtirtc_media.so/recipe.json",
-      "recipe_sha256": "d68332e437b16e7335e2ada9da1bd4fd0c4b369b08712e589aa4b3f5f09c96b4"
+      "recipe_sha256": "8428ecda53da8f837b50f2e5439baf37733ecd84b8cf917c20c7308fa06e7b90"
     }
   ],
   "schema_version": 2,
