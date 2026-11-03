@@ -5,7 +5,7 @@
     "profile_sha256": "bf5a4308b0e8fd168a760da022e949bda0c3654fe03c2efcdf864fb5347b4108",
     "source_tree_sha256": "5ba0a8cd7eb681f81b46166bed91507b100e46de3fa473b8c7ed80fc921c8829"
   },
-  "build_manifest_sha256": "59c6ea0e71be9d94ad29c85b9778b23b636ff3d581b08da42c8f1d16636beda9",
+  "build_manifest_sha256": "87db8b12d590f7f0316b715845f2a8065fa7d8209589876c67009d4d4bbcce73",
   "delivery_relink_coverage": {
     "runtime_sdk_outputs": [
       "libtirtc_media.so"
@@ -40,18 +40,13 @@
     },
     {
       "path": "build-manifest.json",
-      "sha256": "59c6ea0e71be9d94ad29c85b9778b23b636ff3d581b08da42c8f1d16636beda9",
+      "sha256": "87db8b12d590f7f0316b715845f2a8065fa7d8209589876c67009d4d4bbcce73",
       "size": 3839
     },
     {
       "path": "relink/README.md",
       "sha256": "6d4bd7b2b76fdd618fd997326a421e660b6643ae3c8d9c1743694d4b76057f02",
       "size": 903
-    },
-    {
-      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/1d892ac6c274b4a9-libtirtc_third_tencent_xlog.a",
-      "sha256": "1d892ac6c274b4a976713c1ccffdd409029a1344ce5a82395926c5f5fda3038e",
-      "size": 322714
     },
     {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/229b9b574bd1bf7e-libtirtc_third_tencent_xlog_boost.a",
@@ -69,14 +64,24 @@
       "size": 669310
     },
     {
+      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/441dc3c0809097fc-libtirtc_runtime_storage.a",
+      "sha256": "441dc3c0809097fcf4881568dc4cd8f56f99b1cae183db9f04f2804ab8e2c066",
+      "size": 779060
+    },
+    {
+      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/4597dd5e996072b7-libtirtc_third_tencent_xlog.a",
+      "sha256": "4597dd5e996072b71887085062d827704ec61f52fc94f85e0aff574b5b447f74",
+      "size": 322714
+    },
+    {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/4aed97ecfc78622f-libopus.a",
       "sha256": "4aed97ecfc78622fc7675e2aad6278e0ae042e724667f6ec31bb44e68b4e88c3",
       "size": 910822
     },
     {
-      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/4f882e511fc8af05-libcrypto.a",
-      "sha256": "4f882e511fc8af05fcaf8ed8982bcdefc17900d5196d79b13d3a3bbeac7528eb",
-      "size": 11031226
+      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/536bc5ee902712f9-libtirtc_runtime_facade.a",
+      "sha256": "536bc5ee902712f9fb79bc2186cc687418fadf935104985efa01dff65d2fe3f8",
+      "size": 2011676
     },
     {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/5732ef4ed7605117-libtirtc_third_miniz.a",
@@ -84,9 +89,9 @@
       "size": 111692
     },
     {
-      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/5c1f988f8dcafeaa-libtirtc_runtime_media.a",
-      "sha256": "5c1f988f8dcafeaab4305a1c7f0130f42dd4137d01456b192efb2dd09aa5fb65",
-      "size": 863878
+      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/5b6e20962f127be6-libtirtc_runtime_transport.a",
+      "sha256": "5b6e20962f127be67708ebcee19b4893f81821097953faad439338c596c056fd",
+      "size": 290886
     },
     {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/5f4e67320cd38078-libssl.a",
@@ -94,14 +99,19 @@
       "size": 2057536
     },
     {
-      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/714f8c2f664273e1-libtirtc_runtime_foundation_http.a",
-      "sha256": "714f8c2f664273e16bf92325c3ebc911425d13b960cd57318e78e8f6f0e8a7e6",
-      "size": 1056666
-    },
-    {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/7db4a489c7e744e0-tirtc_media_exports_linux.map",
       "sha256": "7db4a489c7e744e0b3a7c060f5b9b496af71ffc181fcbae46bd8dc538c1f2d8a",
       "size": 7509
+    },
+    {
+      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/85886641671bcfcc-libtirtc_runtime_foundation_logging.a",
+      "sha256": "85886641671bcfccdd5b3f4a986ac0c9bef1a3726cac8f80a3c5923efd4b98f9",
+      "size": 1091684
+    },
+    {
+      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/88584d25ccb3dec9-libtirtc_runtime_media.a",
+      "sha256": "88584d25ccb3dec9547976b4f407b7c58650fb84af42ceb8a2d20aa53068c939",
+      "size": 863966
     },
     {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/8bd59a6f9a7fb1ee-libtirtc_runtime_video.a",
@@ -109,24 +119,14 @@
       "size": 137082
     },
     {
-      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/8e593da7331058fb-libtirtc_runtime_facade.a",
-      "sha256": "8e593da7331058fb2adc16d5c4a354800dc41fed3532d9ce298ce59f332bafb5",
-      "size": 1975994
-    },
-    {
-      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/948fccd5bfd01fb3-libtirtc_runtime_storage.a",
-      "sha256": "948fccd5bfd01fb30ec9d27554d3666cb38aed2cf9ea010263a446afc491c9d0",
-      "size": 745160
+      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/8eb64c83604645ce-libtirtc_runtime_foundation_http.a",
+      "sha256": "8eb64c83604645cea85ac1ea4c6b4457d6b9e3a9074abf9a7cd780d6ddea69af",
+      "size": 1091682
     },
     {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/95aef8518ae56d2c-libwebrtc-audio-processing-2.a",
       "sha256": "95aef8518ae56d2c0efe934d4a5a26ef2fe3ed4f516daf2847e1ba708f5f70bf",
       "size": 5121936
-    },
-    {
-      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/9b70072506fd0c8e-libtirtc_runtime_auth.a",
-      "sha256": "9b70072506fd0c8e8e05104a43d1c8e3f7761741271924a4545f404ee0adbc3e",
-      "size": 170700
     },
     {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/9fbb1250b45d6b03-tirtc_media_aggregate_anchor.c.o",
@@ -139,9 +139,19 @@
       "size": 541660
     },
     {
+      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/b387d2b7aecbc0f8-libtirtc_runtime_auth.a",
+      "sha256": "b387d2b7aecbc0f87d31dc5e7c4dba2266b872f5883f9397783af915da28b53d",
+      "size": 172604
+    },
+    {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/c50fcfb78b4f19de-libtirtc_third_tencent_xlog_comm.a",
       "sha256": "c50fcfb78b4f19de8287569c356d2b042b85a9020c7bd6fcb01ed65484f0a2d7",
       "size": 132972
+    },
+    {
+      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/d3485baf3bb9cfba-libcrypto.a",
+      "sha256": "d3485baf3bb9cfbade06e32bdad4732de2e20d08e8a9d8b8249a07b24bdac3b4",
+      "size": 11031226
     },
     {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/d3ad71d402c546b9-libtirtc_runtime_audio.a",
@@ -149,19 +159,9 @@
       "size": 286432
     },
     {
-      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/dd84976355534990-libtirtc_runtime_foundation_logging.a",
-      "sha256": "dd849763555349909e3c81d1da3da68fad64fc07eaba339f95ac03a29438bfe0",
-      "size": 1037386
-    },
-    {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/files/e022e7dd6ff077fc-libtirtc_runtime_media_contract.a",
       "sha256": "e022e7dd6ff077fc1efd73017d332e7bc8499e45f12cddde09b643d3bf72c32d",
       "size": 41696
-    },
-    {
-      "path": "relink/linux-x64/libtirtc_media.so/inputs/files/f299d0beb521834e-libtirtc_runtime_transport.a",
-      "sha256": "f299d0beb521834e3aa57f157e056fa584a95a36821236c6e38ec15f1847179a",
-      "size": 286726
     },
     {
       "path": "relink/linux-x64/libtirtc_media.so/inputs/library-dirs/229d6fba2e110afd/libTiRTC.a",
@@ -180,7 +180,7 @@
     },
     {
       "path": "relink/linux-x64/libtirtc_media.so/recipe.json",
-      "sha256": "8428ecda53da8f837b50f2e5439baf37733ecd84b8cf917c20c7308fa06e7b90",
+      "sha256": "03f11904c275a9361e761277c2df106e6b6e0c9677b99f73edb0eefa3363c4fc",
       "size": 9689
     },
     {
@@ -204,11 +204,11 @@
   "platform": "linux-x64",
   "relink_outputs": [
     {
-      "baseline_sha256": "7194fd95678203fb8c45b50c54f38cfb688aad3aaac51fa3172de756ad1ae855",
+      "baseline_sha256": "e89f278000a4b7b3c77a7b30134763aa7463c05b5c96d9aaa67717a0fea23d02",
       "input_count": 26,
       "output_name": "libtirtc_media.so",
       "recipe": "relink/linux-x64/libtirtc_media.so/recipe.json",
-      "recipe_sha256": "8428ecda53da8f837b50f2e5439baf37733ecd84b8cf917c20c7308fa06e7b90"
+      "recipe_sha256": "03f11904c275a9361e761277c2df106e6b6e0c9677b99f73edb0eefa3363c4fc"
     }
   ],
   "schema_version": 2,

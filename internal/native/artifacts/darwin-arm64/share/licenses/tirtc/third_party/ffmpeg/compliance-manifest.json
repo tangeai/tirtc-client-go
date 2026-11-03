@@ -5,7 +5,7 @@
     "profile_sha256": "bf5a4308b0e8fd168a760da022e949bda0c3654fe03c2efcdf864fb5347b4108",
     "source_tree_sha256": "5ba0a8cd7eb681f81b46166bed91507b100e46de3fa473b8c7ed80fc921c8829"
   },
-  "build_manifest_sha256": "15ef0179b6d21f055e290416b8b2de84e2cadebfb96c143e49a25d2964730b85",
+  "build_manifest_sha256": "c8bc887a4896cf8bc9c05abf65023295232c4e82fb815fbb9d4de03deb5b5f92",
   "delivery_relink_coverage": {
     "darwin_framework": {
       "covered": false,
@@ -47,7 +47,7 @@
     },
     {
       "path": "build-manifest.json",
-      "sha256": "15ef0179b6d21f055e290416b8b2de84e2cadebfb96c143e49a25d2964730b85",
+      "sha256": "c8bc887a4896cf8bc9c05abf65023295232c4e82fb815fbb9d4de03deb5b5f92",
       "size": 6162
     },
     {
@@ -56,9 +56,34 @@
       "size": 903
     },
     {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/0dbccbab68b29a35-libtirtc_runtime_foundation_logging.a",
-      "sha256": "0dbccbab68b29a3536024928c4d05cbdfa1a128928638f11b459ff0d61d02be6",
-      "size": 726264
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/03d258823945b424-libtirtc_runtime_media.a",
+      "sha256": "03d258823945b4244c01692db51ea88ea5e58dae6ac171fbbde17ee6861f92c8",
+      "size": 636920
+    },
+    {
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/0df35a4b03295509-libtirtc_runtime_transport.a",
+      "sha256": "0df35a4b03295509c46f23f5eb8d094df4ae3a21deaefab6aac16392725fe96a",
+      "size": 235008
+    },
+    {
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/12cb07dd6396ad2b-libcrypto.a",
+      "sha256": "12cb07dd6396ad2bafb81c25db29f3068e757b01689486e26bdfb8e0155a8406",
+      "size": 6819048
+    },
+    {
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/1bfcc4b72b25422d-libopus.a",
+      "sha256": "1bfcc4b72b25422dcfc5790eed9e5390cb25b8e52a228bdc01b7a17528c7b3ba",
+      "size": 648088
+    },
+    {
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/1d786331592621af-libwebrtc-audio-processing-2.a",
+      "sha256": "1d786331592621afd002e33423fab2907a2fd298f02b0f6e45c4591588393420",
+      "size": 3473424
+    },
+    {
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/24101438219d18e1-libtirtc_third_tencent_xlog_comm.a",
+      "sha256": "24101438219d18e1d89c4cd63c6fb027b89954d7b918732d7b081038bacafeca",
+      "size": 97504
     },
     {
       "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/2b68006a63750d5f-libTiRTC.a",
@@ -66,59 +91,49 @@
       "size": 1442400
     },
     {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/2c13ffce0fc48c47-libopus.a",
-      "sha256": "2c13ffce0fc48c471232e837ec78108cd1211fa876c3bdd81229c9be58b07d61",
-      "size": 648088
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/2e2542553dea1bc0-libtirtc_runtime_storage.a",
+      "sha256": "2e2542553dea1bc0d27f06b05ca8892b86b45b8223414f68776efda9e4862dc9",
+      "size": 665184
     },
     {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/37325b5fbf9d674d-libtirtc_runtime_transport.a",
-      "sha256": "37325b5fbf9d674dc90686a0c3416bc59caae0ef1a9df1c4ba457707c020eb01",
-      "size": 230920
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/362de30815900094-libopencore-amrnb.a",
+      "sha256": "362de308159000946d6733bab3ca54ea0b1863cc58ea87971b06855f9c0709c7",
+      "size": 257744
     },
     {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/45e35bd2de2fa457-libtirtc_runtime_facade.a",
-      "sha256": "45e35bd2de2fa457d1b0941ea715a45c7e8c141320fe2ce00a5bdb7dc8b0afeb",
-      "size": 1811608
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/6fcfd7d4f1643321-libtirtc_third_tencent_xlog_zstd.a",
+      "sha256": "6fcfd7d4f16433212a84bae657b1e9effec6409f5f81f4e155c72a7cba4f7000",
+      "size": 430816
     },
     {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/4a1e54afd41f24b9-libtirtc_third_tencent_xlog_comm.a",
-      "sha256": "4a1e54afd41f24b96cb9b75efff03c71e80e79528d6827c48ee692b59030f65f",
-      "size": 97504
-    },
-    {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/4c92b8d784f6fe75-libtirtc_runtime_audio.a",
-      "sha256": "4c92b8d784f6fe757f43c5230e94756d2d157207ff2a75cc4037447130b4dfc1",
-      "size": 268776
-    },
-    {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/502cec71ed11b2e9-libcrypto.a",
-      "sha256": "502cec71ed11b2e9a385525d5f0b46c6864574b1c45528de8e454ba2b604510c",
-      "size": 6819048
-    },
-    {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/58514290787acb6d-libtirtc_runtime_media.a",
-      "sha256": "58514290787acb6d77a799c605994bd7547879dafe8a8ac0afbf14226a9b70b1",
-      "size": 636856
-    },
-    {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/5c2be18d2956c3df-libtirtc_third_tencent_xlog.a",
-      "sha256": "5c2be18d2956c3df11a5414b7a2b9b49d2dd14899abf77190a665cdec06e85a7",
-      "size": 225704
-    },
-    {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/5d3b6ab5e2490a8d-libwebrtc-audio-processing-2.a",
-      "sha256": "5d3b6ab5e2490a8dc88addf297eff111568cf9858af833de99731b8d934f78f6",
-      "size": 3473424
-    },
-    {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/775499d5960eec7f-libtirtc_runtime_video.a",
-      "sha256": "775499d5960eec7f437f521f0ffc9d98ea94c3215f231a9dcf6a315a712f7d98",
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/70aa7716f2987d42-libtirtc_runtime_video.a",
+      "sha256": "70aa7716f2987d42a93a1f4ec219d893de335eb679674a6e1dbaddf6bee36db8",
       "size": 248392
     },
     {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/9230216e387904be-libtirtc_third_tencent_xlog_zstd.a",
-      "sha256": "9230216e387904be118b10886c4d40e04ed2bc2b7ce0783af12148dbdc5cc79a",
-      "size": 430816
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/75e5fc3edb10175d-libtirtc_runtime_media_contract.a",
+      "sha256": "75e5fc3edb10175db32c7ef37a02fcc0591d2471087fe6a4985a1c3e10672b98",
+      "size": 28168
+    },
+    {
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/77ccd8f70dbc68e9-libssl.a",
+      "sha256": "77ccd8f70dbc68e92e3c420ee17ef1325033a055b0c300f694da17384916dba1",
+      "size": 1344288
+    },
+    {
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/7ad5e6126f72285f-libtirtc_runtime_foundation_logging.a",
+      "sha256": "7ad5e6126f72285f0326a63379e09e5e6cbdab5e5b68c5d3a5b8a6d3d3f3f875",
+      "size": 768712
+    },
+    {
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/8a3ab7b11c0ef5af-libtirtc_runtime_audio.a",
+      "sha256": "8a3ab7b11c0ef5af100433cc5413c677e7b25db18e2369d75eb3973597bc5ff3",
+      "size": 268776
+    },
+    {
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/93925a74646f9fd2-libtirtc_third_miniz.a",
+      "sha256": "93925a74646f9fd2ac90e3f721965c5bdf64796099ea5b9442de0769cd0f504f",
+      "size": 98944
     },
     {
       "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/948996b5778d8aca-libtgrtc.dylib",
@@ -126,19 +141,24 @@
       "size": 2952240
     },
     {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/99b5aa678a25bce0-libtirtc_third_miniz.a",
-      "sha256": "99b5aa678a25bce03e0efd6296bbc2ae95150cedffe86f6006b45d40ab5f75f3",
-      "size": 98944
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/9b9d76eba2ca8543-libtirtc_runtime_facade.a",
+      "sha256": "9b9d76eba2ca8543d70f39df7b0736527bf77bd74977f4feb449f70b018c7500",
+      "size": 1840120
     },
     {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/a66308caf9ab58d7-libtirtc_third_webrtc_neteq.a",
-      "sha256": "a66308caf9ab58d7223094fa3bc5e0426f36c17ea65a7123cce793391c9a3d21",
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/a19eca63dfee930a-libtirtc_third_webrtc_neteq.a",
+      "sha256": "a19eca63dfee930a50e27fc268bb769612a02a44fc5286463b20c027121dc4f7",
       "size": 530128
     },
     {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/b089e1458c502ee9-libssl.a",
-      "sha256": "b089e1458c502ee9a5bf9bee0bce204a12cd89382049c1917d2ad7849c16bbef",
-      "size": 1344288
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/a2a44389155625e8-libtirtc_runtime_foundation_http.a",
+      "sha256": "a2a44389155625e84d5304b2aef7e1d73f2d64e629c4d4802ef7ed0f37523603",
+      "size": 822352
+    },
+    {
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/b1af82cba840a44c-libtirtc_runtime_auth.a",
+      "sha256": "b1af82cba840a44c1bb9304cd00f4421a8e571ef347a3ce0b04415d29952c017",
+      "size": 129056
     },
     {
       "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/b63432c81a522693-libTiRTC.dylib",
@@ -146,19 +166,9 @@
       "size": 813808
     },
     {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/bdcf346094934240-libtirtc_third_tencent_xlog_boost.a",
-      "sha256": "bdcf3460949342404c5cd6542210b262a4a53fa7e6efb590ab5f135a09a18c2b",
-      "size": 163136
-    },
-    {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/d600960efe2ef7c0-libtirtc_runtime_foundation_http.a",
-      "sha256": "d600960efe2ef7c0b6480cfaf0c9057c05e5841a0df467d76845ee844c04f605",
-      "size": 788104
-    },
-    {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/db7382cfd33bb948-libtirtc_runtime_auth.a",
-      "sha256": "db7382cfd33bb9488dc367a44df3bc974464fb50ad3a65c1a044a9fcf62b0072",
-      "size": 127632
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/c393c41088ab151b-libtirtc_third_tencent_xlog.a",
+      "sha256": "c393c41088ab151b0e6617bf0b8cbbe4ee9b5e95453fb70632311d218aafde0e",
+      "size": 225704
     },
     {
       "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/e1e240514fc8c7b3-tirtc_media_exports_macos.txt",
@@ -171,23 +181,13 @@
       "size": 528
     },
     {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/f4661fb5d0cf5bd0-libtirtc_runtime_media_contract.a",
-      "sha256": "f4661fb5d0cf5bd0577b6d88340ffeba7663eae14ac45cea056b866596cb6bbd",
-      "size": 28168
-    },
-    {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/f4d1233197b974e7-libopencore-amrnb.a",
-      "sha256": "f4d1233197b974e7a94acbd0b11ff6167fd0799e8d6f546f248bfde0c6bf53ad",
-      "size": 257744
-    },
-    {
-      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/f9bd9d9315669503-libtirtc_runtime_storage.a",
-      "sha256": "f9bd9d93156695039f698e40c325c45ab2fae3888f249e6103033f51e249733e",
-      "size": 652920
+      "path": "relink/macos-arm64/libtirtc_media.dylib/inputs/files/f4057ce61cb2b7a4-libtirtc_third_tencent_xlog_boost.a",
+      "sha256": "f4057ce61cb2b7a4327b25a8157d7dab37f73d3ba5444d8ea0b7fc34bb9b02df",
+      "size": 163136
     },
     {
       "path": "relink/macos-arm64/libtirtc_media.dylib/recipe.json",
-      "sha256": "118ce4f0d98c66b7174011d67f66d5a6aa70f0790bc41c0c3a2650de1aaede77",
+      "sha256": "cae41b1184a7f0a9ec54f9b7cb16039d87881546346bfa371a5efc420f1f6665",
       "size": 11521
     },
     {
@@ -211,11 +211,11 @@
   "platform": "macos-arm64",
   "relink_outputs": [
     {
-      "baseline_sha256": "498c5a3f8b443f5ad7ce0fd6534c250819cf402b8207e0877902f56d50d5c252",
+      "baseline_sha256": "24b2095e2d04b848b38d70fbdfdda712320698ce232c30ebd76778f3e27a0955",
       "input_count": 26,
       "output_name": "libtirtc_media.dylib",
       "recipe": "relink/macos-arm64/libtirtc_media.dylib/recipe.json",
-      "recipe_sha256": "118ce4f0d98c66b7174011d67f66d5a6aa70f0790bc41c0c3a2650de1aaede77"
+      "recipe_sha256": "cae41b1184a7f0a9ec54f9b7cb16039d87881546346bfa371a5efc420f1f6665"
     }
   ],
   "schema_version": 2,

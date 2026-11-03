@@ -2,19 +2,19 @@
   "artifacts": [
     {
       "path": "lib/libavcodec.a",
-      "sha256": "12ec258a62949809ad8fdbafedb279ec808b010fe82c582d4af5906625380a5c"
+      "sha256": "081042b89085b5098bd572f25b836db183209a46483871b2b3f1647a2a90964f"
     },
     {
       "path": "lib/libavformat.a",
-      "sha256": "ddc11e901752b607be4781bc18b5877856d96f3d65587c6d132fe323cd0b4987"
+      "sha256": "226e35390eac9c853a12c75472b656fe7a11c89940031319985f5d9f8a3d4e39"
     },
     {
       "path": "lib/libavutil.a",
-      "sha256": "310459ff2c6ff74ac85346137091bf776432016fa7823304232c97ed7d473b62"
+      "sha256": "0c860ab7e5726150a9621082344372599872697e644615df3b631d306625359e"
     },
     {
       "path": "lib/libswresample.a",
-      "sha256": "0e00f950c5bdb4241c7a26c400ae1258c86f1a71ba31d2154bf162cf4c883b15"
+      "sha256": "7f9f2be874817de021f87c187f4b447ee918a8638eaa14ce2d52f78843e2b15d"
     },
     {
       "path": "lib/libswscale.a",

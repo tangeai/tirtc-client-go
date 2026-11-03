@@ -6,9 +6,9 @@ import (
 )
 
 const (
-	releaseVersion = "2.6.0-alpha.18"
-	buildTimeUTC = "2026-10-25T01:41:25Z"
-	sourceRevision = "13856fde0b9ae33350d0188895e83f329cfc5ad2"
+	releaseVersion = "2.6.2"
+	buildTimeUTC = "2026-11-03T08:13:05Z"
+	sourceRevision = "34b6fdaf761b3bd407f0f5ecefacbf36906ab211"
 	sourceDirty = 0
 )
 
