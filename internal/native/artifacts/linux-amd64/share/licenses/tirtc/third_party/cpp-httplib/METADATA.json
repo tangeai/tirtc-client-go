@@ -10,7 +10,7 @@
   },
   "source": {
     "root": "src",
-    "tree_sha256": "0f9af5c5773581bd1807f9bd8bfa4acb458432330bf6ab56d80ab1fbb77490c0"
+    "tree_sha256": "96a3b4cc635aaebbe25fb23e0cca245504e0c3c3814b2cc04cf553b968626868"
   },
   "licenses": [
     {
@@ -22,6 +22,8 @@
   "local_changes": [
     "Relative to v0.15.3 the Runtime snapshot contains TiRTC clang-tidy annotations, SSL private-key password support, and Win32 desktop file-mapping calls that remain available to the MinGW Windows build; Git is the canonical current source.",
     "Retain bounded client SSL-connect/ready-wait failure facts before SSL cleanup, using non-consuming error-queue peek and preserved errno; distinguish descriptor-limit rejection from syscall errors without changing handshake, certificate verification, timeout, or retry behavior.",
-    "Retain bounded original client DNS, first/last numeric target and socket/TCP/TLS/I-O/protocol observations at their existing return branches before cleanup; preserve errno/Winsock and only peek the SSL error queue. Fixed progress/timing and Hello observations do not alter request acceptance, trust, retry, timeout, or return decisions; no portable socket counters are claimed."
+    "Retain bounded original client DNS, first/last numeric target and socket/TCP/TLS/I-O/protocol observations at their existing return branches before cleanup; preserve errno/Winsock and only peek the SSL error queue. Fixed progress/timing and Hello observations do not alter request acceptance, trust, retry, timeout, or return decisions; no portable socket counters are claimed.",
+    "Allow the owning synchronous Runtime HTTP request to supply its cancellation flag to TLS connection readiness waits. Poll that flag within the original wait deadline, without a watcher thread or socket ownership transfer; report explicit cancellation separately from SSL timeout, trust and transport failures.",
+    "Allow each client Request to disable the SSLPeerCouldBeClosed_ written-request retry. Preserve the upstream default for all other requests; Runtime reusable cloud-storage POST requests return that failure to their existing owner retry budget."
   ]
 }

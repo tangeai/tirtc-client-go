@@ -2,19 +2,19 @@
   "artifacts": [
     {
       "path": "lib/libavcodec.a",
-      "sha256": "faacecebe74ad47a8276dd12f3475f803e30357f7c182e09e88ebe417ae19c3b"
+      "sha256": "ace279593f49dbdde04b17730893c2fff61042ff9fffaf4301a7a2b25640c885"
     },
     {
       "path": "lib/libavformat.a",
-      "sha256": "a9c60eb9ef44c15ac5eb7f67260d6bca47a8f041ef7abc9bc7f55cd77c9d289a"
+      "sha256": "5508e478d370702a6bfac97923160fdcb611e3cbacc25ee49e8886e100dd4ec3"
     },
     {
       "path": "lib/libavutil.a",
-      "sha256": "1adc83ec688b647e29c04cb50377947c54aec782a67a5c585a166f487f71855c"
+      "sha256": "b4c3ca4897ff1dd5b86bcf29e9641b34ffc7e0432ded0d9344376004ff251156"
     },
     {
       "path": "lib/libswresample.a",
-      "sha256": "2a09a5a93cf7a43f74a35b70314c37af4f645d9e1166c92f9bcc1b5f3d0eba37"
+      "sha256": "790bab39353b237e52041bb2b086b33d4eb8b11a337c70f7db8e8ec6e4adc1c4"
     },
     {
       "path": "lib/libswscale.a",
@@ -73,7 +73,7 @@
     "c_flags": "-O3 -DNDEBUG -fPIC -fvisibility=hidden -ffunction-sections -fdata-sections",
     "cc": "/usr/bin/clang-21",
     "cmake_generator": "Ninja",
-    "cmake_version": "4.4.4",
+    "cmake_version": "4.4.5",
     "compiler_id": "Clang",
     "compiler_target": "",
     "compiler_version": "21.1.8",

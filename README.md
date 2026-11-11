@@ -67,4 +67,4 @@ Recording、Export 和 Snapshot 返回 Runtime cache 中的临时文件。应用
 
 ## 仓库入口
 
-测试责任、实现、候选证据与缺口见 [TEST.html](https://gitlab.tange-ai.com/tirtc-nexus/tirtc/-/blob/develop/go/TEST.html)，执行使用 [go-test](https://gitlab.tange-ai.com/tirtc-nexus/tirtc/-/blob/develop/.agents/skills/go-test/SKILL.md)。公开发布使用 [sdk-release-publish](https://gitlab.tange-ai.com/tirtc-nexus/tirtc/-/blob/develop/.agents/skills/sdk-release-publish/SKILL.md)。完整公开声明以 Go 类型、Go doc 与两个 canonical Example 为准。
+测试责任、实现、候选证据与缺口见 [TEST.html](https://gitlab.tange-ai.com/tirtc-nexus/tirtc/-/blob/main/go/TEST.html)，执行使用 [go-test](https://gitlab.tange-ai.com/tirtc-nexus/tirtc/-/blob/main/.agents/skills/go-test/SKILL.md)。公开发布使用 [sdk-release-publish](https://gitlab.tange-ai.com/tirtc-nexus/tirtc/-/blob/main/.agents/skills/sdk-release-publish/SKILL.md)。完整公开声明以 Go 类型、Go doc 与两个 canonical Example 为准。
