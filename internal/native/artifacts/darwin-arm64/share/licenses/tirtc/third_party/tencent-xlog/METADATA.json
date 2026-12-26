@@ -4,7 +4,6 @@
   "version": "rapid_kit-customized-bce80dcd",
   "kind": "source",
   "upstream": {
-    "url": "https://gitlab.tange-ai.com/tirtc/xlog",
     "branch": "rapid_kit-customized",
     "revision": "bce80dcd2ccefc8239d5152eb5ec335e0c712743"
   },
