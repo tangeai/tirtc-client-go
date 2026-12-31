@@ -2,23 +2,23 @@
   "artifacts": [
     {
       "path": "lib/libavcodec.a",
-      "sha256": "9648d4e56526b4232df85d51a66e4a13c4f07582979761d63eaad3b044cba1a8"
+      "sha256": "9805c7efa074bf8275a94a567042f78ed85f03b70bfb4ef963022812f494f0e2"
     },
     {
       "path": "lib/libavformat.a",
-      "sha256": "e8b5098f07fd78e7625a505a5f743caa66e221819ac5a18f206dfd45801f695c"
+      "sha256": "a81923537c2d93371f11a04e4c528876cff77ddfb2fb1d853c0957e93dfc4fe9"
     },
     {
       "path": "lib/libavutil.a",
-      "sha256": "0d9245b094eb0ccdcd659a9802d27309ddba179a523e7e231ab56c49ea3c3f73"
+      "sha256": "3753f60b175d1456fff1c5219f3caa995e23bb8482d904d10441a077ccc9d81c"
     },
     {
       "path": "lib/libswresample.a",
-      "sha256": "e00cce86e6175609b4596185247dc93345b668fdf5fe1d1257580be16779b2f5"
+      "sha256": "f6398e27fa61213a43852a246b45f8e99a1252ae06e9d69e08737675ee99404f"
     },
     {
       "path": "lib/libswscale.a",
-      "sha256": "362316e78985d6a62fbfbce9969937e6e0b422bc580a58fe372dd958c9c8ea7b"
+      "sha256": "7adc6aed41530297a3bd91dc70dc71fc7d4bd8747b17065b642e4bb5c56878d0"
     }
   ],
   "capabilities": {
@@ -51,8 +51,8 @@
       "file"
     ]
   },
-  "configuration": "--prefix=/ --disable-autodetect --disable-shared --enable-static --enable-pic --disable-programs --disable-doc --disable-everything --enable-small --enable-avcodec --enable-avutil --enable-swresample --enable-swscale --disable-avdevice --disable-avfilter --enable-avformat --disable-network --disable-protocols --disable-demuxers --disable-muxers --disable-filters --disable-bsfs --disable-indevs --disable-outdevs --disable-hwaccels --disable-bzlib --disable-iconv --disable-lzma --disable-sdl2 --disable-xlib --disable-zlib --disable-appkit --disable-audiotoolbox --disable-avfoundation --disable-coreimage --disable-metal --disable-securetransport --disable-videotoolbox --disable-vulkan --disable-debug --enable-muxer=mp4 --enable-protocol=file --enable-decoder=h264 --enable-decoder=hevc --enable-decoder=mjpeg --enable-decoder=aac --enable-decoder=amrnb --enable-decoder=opus --enable-encoder=mjpeg --enable-encoder=aac --enable-parser=h264 --enable-parser=hevc --arch=arm64 --target-os=darwin --pkg-config=/usr/bin/false --cc=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang --cxx=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++ --ar=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ar --ranlib=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ranlib --strip=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip --nm=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/nm --extra-cflags='-O3 -DNDEBUG -fPIC -fvisibility=hidden -ffunction-sections -fdata-sections -arch arm64 -Werror=unguarded-availability-new -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk -mmacosx-version-min=11.5 -Os' --extra-ldflags='-fPIC -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk -mmacosx-version-min=11.5' --sysroot=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk --host-cc=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang --host-cflags='-O3 -DNDEBUG -fPIC -fvisibility=hidden -ffunction-sections -fdata-sections -arch arm64 -Werror=unguarded-availability-new -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk -mmacosx-version-min=11.5'",
-  "fingerprint": "994d23b1d13621891f7e138a2d99d509cf162743ba5e1f233a134f0032ba8441",
+  "configuration": "--prefix=/ --disable-autodetect --disable-shared --enable-static --enable-pic --disable-programs --disable-doc --disable-everything --enable-small --enable-avcodec --enable-avutil --enable-swresample --enable-swscale --disable-avdevice --disable-avfilter --enable-avformat --disable-network --disable-protocols --disable-demuxers --disable-muxers --disable-filters --disable-bsfs --disable-indevs --disable-outdevs --disable-hwaccels --disable-bzlib --disable-iconv --disable-lzma --disable-sdl2 --disable-xlib --disable-zlib --disable-appkit --disable-audiotoolbox --disable-avfoundation --disable-coreimage --disable-metal --disable-securetransport --disable-videotoolbox --disable-vulkan --disable-debug --enable-muxer=mp4 --enable-protocol=file --enable-decoder=h264 --enable-decoder=hevc --enable-decoder=mjpeg --enable-decoder=aac --enable-decoder=amrnb --enable-decoder=opus --enable-encoder=mjpeg --enable-encoder=aac --enable-parser=h264 --enable-parser=hevc --arch=arm64 --target-os=darwin --pkg-config=/usr/bin/false --cc=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang --cxx=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++ --ar=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ar --ranlib=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ranlib --strip=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip --nm=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/nm --extra-cflags='-O3 -DNDEBUG -fPIC -fvisibility=hidden -ffunction-sections -fdata-sections -arch arm64 -Werror=unguarded-availability-new -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -mmacosx-version-min=11.5 -Os' --extra-ldflags='-fPIC -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -mmacosx-version-min=11.5' --sysroot=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk --host-cc=/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang --host-cflags='-O3 -DNDEBUG -fPIC -fvisibility=hidden -ffunction-sections -fdata-sections -arch arm64 -Werror=unguarded-availability-new -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -mmacosx-version-min=11.5'",
+  "fingerprint": "16f58abd8cefd6eaf7f5cec4a6957569e3e034847213056670a6425fe805d77a",
   "libraries": [
     "avformat",
     "avcodec",
@@ -66,25 +66,25 @@
   "platform": "macos-arm64",
   "profile_sha256": "bf5a4308b0e8fd168a760da022e949bda0c3654fe03c2efcdf864fb5347b4108",
   "schema_version": 2,
-  "source_tree_sha256": "5ba0a8cd7eb681f81b46166bed91507b100e46de3fa473b8c7ed80fc921c8829",
+  "source_tree_sha256": "183051736b683c15ac9e34ae1f4e164530a4778fa91c5e1aa6ef3a9beda3c8ae",
   "toolchain": {
     "ar": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ar",
     "build_type": "Release",
-    "c_flags": "-O3 -DNDEBUG -fPIC -fvisibility=hidden -ffunction-sections -fdata-sections -arch arm64 -Werror=unguarded-availability-new -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk -mmacosx-version-min=11.5",
+    "c_flags": "-O3 -DNDEBUG -fPIC -fvisibility=hidden -ffunction-sections -fdata-sections -arch arm64 -Werror=unguarded-availability-new -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -mmacosx-version-min=11.5",
     "cc": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang",
     "cmake_generator": "Ninja",
     "cmake_version": "4.2.3",
     "compiler_id": "AppleClang",
     "compiler_target": "",
-    "compiler_version": "21.0.0.21000334",
+    "compiler_version": "21.0.0.21000503",
     "cxx": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-    "cxx_flags": "-O3 -DNDEBUG -fPIC -fvisibility=hidden -ffunction-sections -fdata-sections -arch arm64 -Werror=unguarded-availability-new -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk -mmacosx-version-min=11.5",
+    "cxx_flags": "-O3 -DNDEBUG -fPIC -fvisibility=hidden -ffunction-sections -fdata-sections -arch arm64 -Werror=unguarded-availability-new -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -mmacosx-version-min=11.5",
     "deployment_target": "11.5",
-    "ld_flags": "-fPIC -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk -mmacosx-version-min=11.5",
+    "ld_flags": "-fPIC -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -mmacosx-version-min=11.5",
     "make": "/usr/bin/make",
     "nm": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/nm",
     "ranlib": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ranlib",
-    "sdk_sysroot": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk",
+    "sdk_sysroot": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk",
     "strip": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip",
     "toolchain_file": "",
     "toolchain_file_sha256": ""

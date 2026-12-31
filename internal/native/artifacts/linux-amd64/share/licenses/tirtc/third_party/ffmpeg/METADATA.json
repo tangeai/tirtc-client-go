@@ -9,7 +9,7 @@
   },
   "source": {
     "root": "src",
-    "tree_sha256": "5ba0a8cd7eb681f81b46166bed91507b100e46de3fa473b8c7ed80fc921c8829"
+    "tree_sha256": "183051736b683c15ac9e34ae1f4e164530a4778fa91c5e1aa6ef3a9beda3c8ae"
   },
   "licenses": [
     {
@@ -25,7 +25,8 @@
   ],
   "local_changes": [
     "The official revision is retained as the offline build closure for libavformat, libavcodec, libavutil, libswresample and libswscale; programs, documentation bodies, reference media, disabled library trees and unrelated test sources are excluded.",
-    "The optional GPL-only libavcodec x86 files and the disabled x264, x265, OpenH264 and OpenCORE codec wrapper sources are excluded from the retained closure.",
-    "The outer CMake owner drives the unmodified retained sources as static PIC libraries with the checked FFmpegProfile.cmake allowlist; no patch is applied during the build."
+    "The optional GPL-only libavcodec x86 files, unused GPL-only helpers (libavutil/macos_kperf.{c,h}, compat/solaris/make_sunver.pl), and the disabled x264, x265, OpenH264 and OpenCORE codec wrapper sources are excluded from the retained closure.",
+    "Backported official upstream FFmpeg LGPL-2.1-or-later license header corrections with zero code changes: 2f2d6f21eb194ff127344c3b0d038f5069182cfa (backported to release/9.1 as f808c539ae0d367d5f5a484d06741108ae4ab51f) for libavutil/aarch64/crc.S, and 6fa44faf5d61db3d4bedbf951adcd70cb7f5d0a4 for libavcodec/aarch64/ac3dsp_init_aarch64.c and libavcodec/aarch64/ac3dsp_neon.S.",
+    "The outer CMake owner drives the retained sources as static PIC libraries with the checked FFmpegProfile.cmake allowlist; no patch is applied during the build."
   ]
 }

@@ -180,7 +180,7 @@ func TestCoveredExportRangeExcludesReportedGapsAndPreRoll(t *testing.T) {
 }
 
 func TestNetworkFailureAdmissionAndCleanupReceipt(t *testing.T) {
-	for _, code := range []int32{6009, 6114, 6136, 6137, 6024, 6000, 6044, 6043, 6115, 6199} {
+	for _, code := range []int32{6009, 6011, 6013, 6018, 6019, 6021, 6047, 6084, 6086, 6136, 6137, 6149, 6114, 6024, 6000, 6044, 6043, 6115, 6199} {
 		for _, callsite := range []string{"cloud.initial_query", "cloud.open_start"} {
 			for _, cleanupFailed := range []bool{false, true} {
 				t.Run(fmt.Sprintf("%d/%s/cleanup=%v", code, callsite, cleanupFailed), func(t *testing.T) {
@@ -199,7 +199,7 @@ func TestNetworkFailureAdmissionAndCleanupReceipt(t *testing.T) {
 						t.Fatal("original operation reason changed", admitted)
 					}
 					payload, err := os.ReadFile(filepath.Join(output, "network-failure.json"))
-					eligible := code == 6009 || code == 6114 || code == 6136 || code == 6137
+					eligible := code == 6009 || code == 6011 || code == 6013 || code == 6018 || code == 6021 || code == 6047 || code == 6084 || code == 6086 || code == 6136 || code == 6137 || code == 6149
 					if !eligible || cleanupFailed {
 						if !errors.Is(err, os.ErrNotExist) {
 							t.Fatal("unqualified failure wrote receipt", string(payload), err)
@@ -235,7 +235,7 @@ func TestNetworkFailureAdmissionAndCleanupReceipt(t *testing.T) {
 	}
 	// The same public error from later media/control paths has no annotation.
 	output := t.TempDir()
-	_ = finishNetworkFailure(output, &storage.Error{Code: 6114}, nil)
+	_ = finishNetworkFailure(output, &storage.Error{Code: 6018}, nil)
 	if _, err := os.Stat(filepath.Join(output, "network-failure.json")); !errors.Is(err, os.ErrNotExist) {
 		t.Fatal("later operation was admitted", err)
 	}
@@ -296,7 +296,7 @@ func TestOnlyInitialCloudCallsAttachNetworkFailure(t *testing.T) {
 	if !reflect.DeepEqual(calls, want) {
 		t.Fatalf("unexpected admission sites: %#v", calls)
 	}
-	original := networkFailure("cloud.initial_query", &storage.Error{Code: 6114})
+	original := networkFailure("cloud.initial_query", &storage.Error{Code: 6018})
 	blocked := filepath.Join(t.TempDir(), "blocked")
 	if err := os.WriteFile(blocked, []byte("file"), 0600); err != nil {
 		t.Fatal(err)

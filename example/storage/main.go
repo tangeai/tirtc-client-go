@@ -143,7 +143,7 @@ func networkFailure(callsite string, err error) error {
 	var public *storage.Error
 	if errors.As(err, &public) {
 		switch public.Code {
-		case 6009, 6114, 6136, 6137:
+		case 6009, 6011, 6013, 6018, 6021, 6047, 6084, 6086, 6136, 6137, 6149:
 			return &networkOperationFailure{callsite: callsite, code: public.Code, cause: err}
 		}
 	}

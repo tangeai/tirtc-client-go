@@ -1,10 +1,10 @@
 {
-  "baseline_sha256": "d87c02c5abda864deeb146001cba50a009f77ff49f252fc1a6392635a5f5cbc3",
+  "baseline_sha256": "0a6856c16ea80fab10d45533e53fd0adce6299f24915d78dedb716c7c5da1996",
   "build_identity": {
-    "fingerprint": "cd9ef871bc81f9ff49d3eab97ef62336190b0e4cf337f6e9d07934cc88220675",
+    "fingerprint": "16711eebea8367c1ce99f75e55b64335501d716e87988a2d8e0b5ee465be268a",
     "platform": "linux-x64",
     "profile_sha256": "bf5a4308b0e8fd168a760da022e949bda0c3654fe03c2efcdf864fb5347b4108",
-    "source_tree_sha256": "5ba0a8cd7eb681f81b46166bed91507b100e46de3fa473b8c7ed80fc921c8829"
+    "source_tree_sha256": "183051736b683c15ac9e34ae1f4e164530a4778fa91c5e1aa6ef3a9beda3c8ae"
   },
   "commands": [
     {
@@ -23,18 +23,18 @@
         "-o",
         "{OUTPUT_DIR}/libtirtc_media.so",
         "{INPUT_ROOT}/files/9fbb1250b45d6b03-tirtc_media_aggregate_anchor.c.o",
-        "-L{INPUT_ROOT}/library-dirs/229d6fba2e110afd",
+        "-L{INPUT_ROOT}/library-dirs/7c0f1e09e595522b",
         "-Wl,-rpath,$ORIGIN",
         "-Xlinker",
         "--push-state",
         "-Xlinker",
         "--whole-archive",
-        "{INPUT_ROOT}/files/1bd74e5d2857c9a1-libtirtc_runtime_facade.a",
-        "{INPUT_ROOT}/files/381898ab8ceaa857-libtirtc_runtime_storage.a",
-        "{INPUT_ROOT}/files/5b6e20962f127be6-libtirtc_runtime_transport.a",
-        "{INPUT_ROOT}/files/88584d25ccb3dec9-libtirtc_runtime_media.a",
+        "{INPUT_ROOT}/files/5c8235209941d3bf-libtirtc_runtime_facade.a",
+        "{INPUT_ROOT}/files/2ab7ccd73f2ba607-libtirtc_runtime_storage.a",
+        "{INPUT_ROOT}/files/1dcd9d9f1760f5c5-libtirtc_runtime_transport.a",
+        "{INPUT_ROOT}/files/ae187bedd635a020-libtirtc_runtime_media.a",
         "{INPUT_ROOT}/files/d3ad71d402c546b9-libtirtc_runtime_audio.a",
-        "{INPUT_ROOT}/files/8bd59a6f9a7fb1ee-libtirtc_runtime_video.a",
+        "{INPUT_ROOT}/files/926c65a61429e00e-libtirtc_runtime_video.a",
         "{INPUT_ROOT}/files/e022e7dd6ff077fc-libtirtc_runtime_media_contract.a",
         "-Xlinker",
         "--pop-state",
@@ -42,7 +42,7 @@
         "{INPUT_ROOT}/files/2a4b0dcb0e43c2d5-libopencore-amrnb.a",
         "{INPUT_ROOT}/files/95aef8518ae56d2c-libwebrtc-audio-processing-2.a",
         "{INPUT_ROOT}/files/41566d4e62cf957d-libtirtc_third_webrtc_neteq.a",
-        "{INPUT_ROOT}/files/512ea2507df40187-libtirtc_third_tencent_xlog.a",
+        "{INPUT_ROOT}/files/219da948cf89fdb5-libtirtc_third_tencent_xlog.a",
         "-ldl",
         "-lm",
         "-Wl,--no-as-needed",
@@ -61,15 +61,15 @@
         "-Xlinker",
         "--end-group",
         "-lm",
-        "{INPUT_ROOT}/files/6afe4ae81ac26d9e-libtirtc_runtime_auth.a",
+        "{INPUT_ROOT}/files/60df7a90d16cd299-libtirtc_runtime_auth.a",
         "-Xlinker",
         "--push-state",
         "-Xlinker",
         "--whole-archive",
-        "{INPUT_ROOT}/files/8cfe45bdab7d3464-libtirtc_runtime_foundation_logging.a",
+        "{INPUT_ROOT}/files/c28ba58c1f43cd15-libtirtc_runtime_foundation_logging.a",
         "-Xlinker",
         "--pop-state",
-        "{INPUT_ROOT}/files/512ea2507df40187-libtirtc_third_tencent_xlog.a",
+        "{INPUT_ROOT}/files/219da948cf89fdb5-libtirtc_third_tencent_xlog.a",
         "-Xlinker",
         "--start-group",
         "{INPUT_ROOT}/files/c50fcfb78b4f19de-libtirtc_third_tencent_xlog_comm.a",
@@ -83,11 +83,11 @@
         "--push-state",
         "-Xlinker",
         "--whole-archive",
-        "{INPUT_ROOT}/files/4f660b5da84ed42a-libtirtc_runtime_foundation_http.a",
+        "{INPUT_ROOT}/files/ba97818c8d244104-libtirtc_runtime_foundation_http.a",
         "-Xlinker",
         "--pop-state",
         "{INPUT_ROOT}/files/5f4e67320cd38078-libssl.a",
-        "{INPUT_ROOT}/files/f3ed9ada1f46f693-libcrypto.a",
+        "{INPUT_ROOT}/files/9292db0f2998bb59-libcrypto.a",
         "-lz"
       ],
       "tool": "/usr/bin/clang++-21",
@@ -96,9 +96,14 @@
   ],
   "inputs": [
     {
-      "path": "files/1bd74e5d2857c9a1-libtirtc_runtime_facade.a",
-      "sha256": "1bd74e5d2857c9a10b39c6e62ed6b1c7a6238970e738878af10d8f75885b7177",
-      "size": 2014028
+      "path": "files/1dcd9d9f1760f5c5-libtirtc_runtime_transport.a",
+      "sha256": "1dcd9d9f1760f5c5759ad311c849e8ce371a7fd01d5bd04ec6b1b0a3efa93c84",
+      "size": 300500
+    },
+    {
+      "path": "files/219da948cf89fdb5-libtirtc_third_tencent_xlog.a",
+      "sha256": "219da948cf89fdb52359f050e61835737a9e339315b392db525a4ee13824f3bd",
+      "size": 322714
     },
     {
       "path": "files/229b9b574bd1bf7e-libtirtc_third_tencent_xlog_boost.a",
@@ -111,9 +116,9 @@
       "size": 364726
     },
     {
-      "path": "files/381898ab8ceaa857-libtirtc_runtime_storage.a",
-      "sha256": "381898ab8ceaa8576ed5168c23002282e7b63a34ab9448605db129054bc4b105",
-      "size": 862454
+      "path": "files/2ab7ccd73f2ba607-libtirtc_runtime_storage.a",
+      "sha256": "2ab7ccd73f2ba6079ceb6bdc4c2ab7c080b8a7b77466629f6bc6e58785f7b672",
+      "size": 879914
     },
     {
       "path": "files/41566d4e62cf957d-libtirtc_third_webrtc_neteq.a",
@@ -126,24 +131,14 @@
       "size": 910822
     },
     {
-      "path": "files/4f660b5da84ed42a-libtirtc_runtime_foundation_http.a",
-      "sha256": "4f660b5da84ed42ac739aa12358010f17f3ec2d741e0aeb7fa1fbd96a21cc915",
-      "size": 1101514
-    },
-    {
-      "path": "files/512ea2507df40187-libtirtc_third_tencent_xlog.a",
-      "sha256": "512ea2507df40187d11a27aee1a33b34d42ae03caf45532dd4037fb8f4d8cc50",
-      "size": 322714
-    },
-    {
       "path": "files/5732ef4ed7605117-libtirtc_third_miniz.a",
       "sha256": "5732ef4ed760511737bb32fdb98e0c361bf0f3114232f62e2eaef33f5511d4b0",
       "size": 111692
     },
     {
-      "path": "files/5b6e20962f127be6-libtirtc_runtime_transport.a",
-      "sha256": "5b6e20962f127be67708ebcee19b4893f81821097953faad439338c596c056fd",
-      "size": 290886
+      "path": "files/5c8235209941d3bf-libtirtc_runtime_facade.a",
+      "sha256": "5c8235209941d3bfbdeaf1375d1a86a7f6b8e834e9d30f7c615ea335d2f5e0b3",
+      "size": 2194964
     },
     {
       "path": "files/5f4e67320cd38078-libssl.a",
@@ -151,9 +146,9 @@
       "size": 2057536
     },
     {
-      "path": "files/6afe4ae81ac26d9e-libtirtc_runtime_auth.a",
-      "sha256": "6afe4ae81ac26d9e18d9b0e3e2548c3d523e0364351b2dd31253c8bd3d8f47f3",
-      "size": 178320
+      "path": "files/60df7a90d16cd299-libtirtc_runtime_auth.a",
+      "sha256": "60df7a90d16cd2992f9a338061be524bab3bf86de072c46fa9a96398626c679a",
+      "size": 178800
     },
     {
       "path": "files/7db4a489c7e744e0-tirtc_media_exports_linux.map",
@@ -161,19 +156,14 @@
       "size": 7509
     },
     {
-      "path": "files/88584d25ccb3dec9-libtirtc_runtime_media.a",
-      "sha256": "88584d25ccb3dec9547976b4f407b7c58650fb84af42ceb8a2d20aa53068c939",
-      "size": 863966
+      "path": "files/926c65a61429e00e-libtirtc_runtime_video.a",
+      "sha256": "926c65a61429e00e5c967e88d08be3b397a9bfaa659302872a0de871ace6d83a",
+      "size": 190368
     },
     {
-      "path": "files/8bd59a6f9a7fb1ee-libtirtc_runtime_video.a",
-      "sha256": "8bd59a6f9a7fb1eec55b8f1fb138cc3d27633e176878272369f137d4fbaa7f31",
-      "size": 137082
-    },
-    {
-      "path": "files/8cfe45bdab7d3464-libtirtc_runtime_foundation_logging.a",
-      "sha256": "8cfe45bdab7d3464335956d8773b86f124c746c794a72357108afb61fb2c21fa",
-      "size": 1095252
+      "path": "files/9292db0f2998bb59-libcrypto.a",
+      "sha256": "9292db0f2998bb59c00370b9c38314be771cbb01bd778cf325f294b219b8f12f",
+      "size": 11031050
     },
     {
       "path": "files/95aef8518ae56d2c-libwebrtc-audio-processing-2.a",
@@ -191,6 +181,21 @@
       "size": 541660
     },
     {
+      "path": "files/ae187bedd635a020-libtirtc_runtime_media.a",
+      "sha256": "ae187bedd635a0200bc45645a4a7313dddda3be16de01c0159daa7b37dbc9922",
+      "size": 903190
+    },
+    {
+      "path": "files/ba97818c8d244104-libtirtc_runtime_foundation_http.a",
+      "sha256": "ba97818c8d244104ef3a9384609235f73786ccbf7b6c30488ad87910048ba529",
+      "size": 1111806
+    },
+    {
+      "path": "files/c28ba58c1f43cd15-libtirtc_runtime_foundation_logging.a",
+      "sha256": "c28ba58c1f43cd15a8a0fe0bea2c228a0952eb250991c3ecdf12b9b0e5753620",
+      "size": 1124080
+    },
+    {
       "path": "files/c50fcfb78b4f19de-libtirtc_third_tencent_xlog_comm.a",
       "sha256": "c50fcfb78b4f19de8287569c356d2b042b85a9020c7bd6fcb01ed65484f0a2d7",
       "size": 132972
@@ -206,28 +211,23 @@
       "size": 41696
     },
     {
-      "path": "files/f3ed9ada1f46f693-libcrypto.a",
-      "sha256": "f3ed9ada1f46f693cd6162cc7f6519de01d13f6b945bec8307b7ac09c93aa5da",
-      "size": 11030994
+      "path": "library-dirs/7c0f1e09e595522b/libTiRTC.a",
+      "sha256": "b3c56f64cc5a6d9f7d9e9e2acd4d549d9dd274e55ae3fba224a588103c0019f0",
+      "size": 1969974
     },
     {
-      "path": "library-dirs/229d6fba2e110afd/libTiRTC.a",
-      "sha256": "d94c257487ca01ff1caae22cd9f54d1e5b51197f2790a993b6faa5bb9eee9cee",
-      "size": 1969358
+      "path": "library-dirs/7c0f1e09e595522b/libTiRTC.so",
+      "sha256": "6fe9aa0830747b08d8d23e8c777ab9c43dbf496ce8004b91576b7d484337498a",
+      "size": 1149944
     },
     {
-      "path": "library-dirs/229d6fba2e110afd/libTiRTC.so",
-      "sha256": "af50d237066124c5856270de0135b7e52e9900d4c341c06b2ab63e6ceca95345",
-      "size": 1149896
-    },
-    {
-      "path": "library-dirs/229d6fba2e110afd/libwebrtc.so",
+      "path": "library-dirs/7c0f1e09e595522b/libwebrtc.so",
       "sha256": "d103646ce47320235df5e2a9333ec234f87fc768bd83144feca022c93c2b1456",
       "size": 82255192
     }
   ],
   "library_directories": [
-    "library-dirs/229d6fba2e110afd"
+    "library-dirs/7c0f1e09e595522b"
   ],
   "output_name": "libtirtc_media.so",
   "platform": "linux-x64",
@@ -245,7 +245,7 @@
     "c_flags": "-O3 -DNDEBUG -fPIC -fvisibility=hidden -ffunction-sections -fdata-sections",
     "cc": "/usr/bin/clang-21",
     "cmake_generator": "Ninja",
-    "cmake_version": "4.4.5",
+    "cmake_version": "4.5.2",
     "compiler_id": "Clang",
     "compiler_target": "",
     "compiler_version": "21.1.8",

@@ -1,10 +1,10 @@
 {
-  "baseline_sha256": "ff64beaf86eacc5f9cbc51c896d70b50f7b2ae54f4eea8c760ab657f3697f031",
+  "baseline_sha256": "3b5e408ce41434d7a00e37e384d68d3882d91bd160120ddb8c76a5cf0b10cad1",
   "build_identity": {
-    "fingerprint": "994d23b1d13621891f7e138a2d99d509cf162743ba5e1f233a134f0032ba8441",
+    "fingerprint": "16f58abd8cefd6eaf7f5cec4a6957569e3e034847213056670a6425fe805d77a",
     "platform": "macos-arm64",
     "profile_sha256": "bf5a4308b0e8fd168a760da022e949bda0c3654fe03c2efcdf864fb5347b4108",
-    "source_tree_sha256": "5ba0a8cd7eb681f81b46166bed91507b100e46de3fa473b8c7ed80fc921c8829"
+    "source_tree_sha256": "183051736b683c15ac9e34ae1f4e164530a4778fa91c5e1aa6ef3a9beda3c8ae"
   },
   "commands": [
     {
@@ -14,7 +14,7 @@
         "-arch",
         "arm64",
         "-isysroot",
-        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk",
         "-mmacosx-version-min=11.5",
         "-dynamiclib",
         "-Wl,-headerpad_max_install_names",
@@ -26,46 +26,46 @@
         "{OUTPUT_DIR}/libtirtc_media.dylib",
         "-install_name",
         "@rpath/libtirtc_media.dylib",
-        "{INPUT_ROOT}/files/f7023975c5e15e84-tirtc_media_aggregate_anchor.c.o",
+        "{INPUT_ROOT}/files/04cf9181044e94eb-tirtc_media_aggregate_anchor.c.o",
         "-Wl,-rpath,@loader_path",
         "-Xlinker",
         "-force_load",
         "-Xlinker",
-        "{INPUT_ROOT}/files/732c143f07287ab8-libtirtc_runtime_facade.a",
+        "{INPUT_ROOT}/files/60411bbdb8918c8e-libtirtc_runtime_facade.a",
         "-Xlinker",
         "-force_load",
         "-Xlinker",
-        "{INPUT_ROOT}/files/0fc4e4fa69aeb495-libtirtc_runtime_storage.a",
+        "{INPUT_ROOT}/files/226d3d49551352ba-libtirtc_runtime_storage.a",
         "-Xlinker",
         "-force_load",
         "-Xlinker",
-        "{INPUT_ROOT}/files/1f086146e833332e-libtirtc_runtime_transport.a",
+        "{INPUT_ROOT}/files/d41aea87c8ac5494-libtirtc_runtime_transport.a",
         "-Xlinker",
         "-force_load",
         "-Xlinker",
-        "{INPUT_ROOT}/files/5fdf812251e56ab3-libtirtc_runtime_media.a",
+        "{INPUT_ROOT}/files/24f2b5e8aa939a64-libtirtc_runtime_media.a",
         "-Xlinker",
         "-force_load",
         "-Xlinker",
-        "{INPUT_ROOT}/files/19e7abf5afab8775-libtirtc_runtime_audio.a",
+        "{INPUT_ROOT}/files/827364c854eecb3f-libtirtc_runtime_audio.a",
         "-Xlinker",
         "-force_load",
         "-Xlinker",
-        "{INPUT_ROOT}/files/678b25e630d29f64-libtirtc_runtime_video.a",
+        "{INPUT_ROOT}/files/613164cb3e16c5df-libtirtc_runtime_video.a",
         "-Xlinker",
         "-force_load",
         "-Xlinker",
-        "{INPUT_ROOT}/files/cdf22fabb516a67c-libtirtc_runtime_media_contract.a",
-        "{INPUT_ROOT}/files/2a5b089344ada852-libopus.a",
-        "{INPUT_ROOT}/files/3fb1c4d394fe2198-libopencore-amrnb.a",
-        "{INPUT_ROOT}/files/1824a12593346b8c-libwebrtc-audio-processing-2.a",
-        "{INPUT_ROOT}/files/09d81b9009579835-libtirtc_third_webrtc_neteq.a",
-        "{INPUT_ROOT}/files/70da522a8521cfb2-libtirtc_third_tencent_xlog.a",
-        "{INPUT_ROOT}/files/b63432c81a522693-libTiRTC.dylib",
-        "{INPUT_ROOT}/files/948996b5778d8aca-libtgrtc.dylib",
-        "{INPUT_ROOT}/files/2b68006a63750d5f-libTiRTC.a",
+        "{INPUT_ROOT}/files/b6a787ea8d0e88a5-libtirtc_runtime_media_contract.a",
+        "{INPUT_ROOT}/files/be3af19ea110ede6-libopus.a",
+        "{INPUT_ROOT}/files/cfd426d316582aec-libopencore-amrnb.a",
+        "{INPUT_ROOT}/files/088a22d60a0d3a47-libwebrtc-audio-processing-2.a",
+        "{INPUT_ROOT}/files/e4c577563f5b8a10-libtirtc_third_webrtc_neteq.a",
+        "{INPUT_ROOT}/files/60684ed10fee5bb0-libtirtc_third_tencent_xlog.a",
+        "{INPUT_ROOT}/files/6f26260995a72c96-libTiRTC.dylib",
+        "{INPUT_ROOT}/files/7d8e2b892a4b529b-libtgrtc.dylib",
+        "{INPUT_ROOT}/files/f6308bab352b76a2-libTiRTC.a",
         "-lm",
-        "{INPUT_ROOT}/files/1824a12593346b8c-libwebrtc-audio-processing-2.a",
+        "{INPUT_ROOT}/files/088a22d60a0d3a47-libwebrtc-audio-processing-2.a",
         "-framework",
         "AudioToolbox",
         "-framework",
@@ -89,17 +89,17 @@
         "{FFMPEG_LIB_DIR}/libswresample.a",
         "{FFMPEG_LIB_DIR}/libswscale.a",
         "{FFMPEG_LIB_DIR}/libavutil.a",
-        "{INPUT_ROOT}/files/1a2d3e1355f042c6-libtirtc_runtime_auth.a",
+        "{INPUT_ROOT}/files/4558c48610fc7529-libtirtc_runtime_auth.a",
         "-Xlinker",
         "-force_load",
         "-Xlinker",
-        "{INPUT_ROOT}/files/8696459ab55f71f4-libtirtc_runtime_foundation_logging.a",
-        "{INPUT_ROOT}/files/70da522a8521cfb2-libtirtc_third_tencent_xlog.a",
-        "{INPUT_ROOT}/files/baf16ea4387b99f3-libtirtc_third_tencent_xlog_comm.a",
-        "{INPUT_ROOT}/files/d51950f6aa4f4827-libtirtc_third_tencent_xlog_boost.a",
-        "{INPUT_ROOT}/files/86b1f37aa62c4a6b-libtirtc_third_tencent_xlog_zstd.a",
-        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk/usr/lib/libz.tbd",
-        "{INPUT_ROOT}/files/2842610401330866-libtirtc_third_miniz.a",
+        "{INPUT_ROOT}/files/d193149f8cd5c3b5-libtirtc_runtime_foundation_logging.a",
+        "{INPUT_ROOT}/files/60684ed10fee5bb0-libtirtc_third_tencent_xlog.a",
+        "{INPUT_ROOT}/files/a527617db5e96286-libtirtc_third_tencent_xlog_comm.a",
+        "{INPUT_ROOT}/files/1df7529d4e54a229-libtirtc_third_tencent_xlog_boost.a",
+        "{INPUT_ROOT}/files/fbb5f807bd020c9f-libtirtc_third_tencent_xlog_zstd.a",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk/usr/lib/libz.tbd",
+        "{INPUT_ROOT}/files/0680573fec9fadfa-libtirtc_third_miniz.a",
         "-framework",
         "Foundation",
         "-lobjc",
@@ -107,11 +107,11 @@
         "-Xlinker",
         "-force_load",
         "-Xlinker",
-        "{INPUT_ROOT}/files/9ecc03f747aeeba9-libtirtc_runtime_foundation_http.a",
+        "{INPUT_ROOT}/files/1e7451bc17c9ed6e-libtirtc_runtime_foundation_http.a",
         "-framework",
         "Security",
-        "{INPUT_ROOT}/files/cbe3e4bdb3ce4232-libssl.a",
-        "{INPUT_ROOT}/files/f50cc998b7813c09-libcrypto.a"
+        "{INPUT_ROOT}/files/f41c4f54e27f00e6-libssl.a",
+        "{INPUT_ROOT}/files/ace634df5bf8d47c-libcrypto.a"
       ],
       "tool": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
       "tool_basename": "clang++"
@@ -119,119 +119,109 @@
   ],
   "inputs": [
     {
-      "path": "files/09d81b9009579835-libtirtc_third_webrtc_neteq.a",
-      "sha256": "09d81b90095798355d20f774a0a7a179bd6716e744fcf719a3ee27fdf6279904",
-      "size": 533224
+      "path": "files/04cf9181044e94eb-tirtc_media_aggregate_anchor.c.o",
+      "sha256": "04cf9181044e94eb683f40e140aa53b985833e41f079b1416e4423bba723b0c4",
+      "size": 528
     },
     {
-      "path": "files/0fc4e4fa69aeb495-libtirtc_runtime_storage.a",
-      "sha256": "0fc4e4fa69aeb495b9a5ec3437ceefdbf87aaad7ff8a2b6c85ff14f556656c5c",
-      "size": 742168
-    },
-    {
-      "path": "files/1824a12593346b8c-libwebrtc-audio-processing-2.a",
-      "sha256": "1824a12593346b8c06778ae0dcf342be88c40c1b142d5746663581b48902d05f",
-      "size": 3489216
-    },
-    {
-      "path": "files/19e7abf5afab8775-libtirtc_runtime_audio.a",
-      "sha256": "19e7abf5afab87757399467fa9c24720021c1098c72011d423cd4d3f90a4e47c",
-      "size": 271368
-    },
-    {
-      "path": "files/1a2d3e1355f042c6-libtirtc_runtime_auth.a",
-      "sha256": "1a2d3e1355f042c697591af27c8b425013baada2e21b8f814964ea65060713bb",
-      "size": 133760
-    },
-    {
-      "path": "files/1f086146e833332e-libtirtc_runtime_transport.a",
-      "sha256": "1f086146e833332efe385f5d92f2fd4941936b8851ac1de0d76d9c4d127d0e0d",
-      "size": 235744
-    },
-    {
-      "path": "files/2842610401330866-libtirtc_third_miniz.a",
-      "sha256": "2842610401330866c02a4fa3b1710856d42300af4ed0503661235349eb46c034",
+      "path": "files/0680573fec9fadfa-libtirtc_third_miniz.a",
+      "sha256": "0680573fec9fadfab56979625159a77f78371139359b5c3138709bde22618a54",
       "size": 99568
     },
     {
-      "path": "files/2a5b089344ada852-libopus.a",
-      "sha256": "2a5b089344ada852d4c65f2103b20f829a6ada5ed29488de66210627c917cb4b",
-      "size": 658952
+      "path": "files/088a22d60a0d3a47-libwebrtc-audio-processing-2.a",
+      "sha256": "088a22d60a0d3a4734374c93bd2f103c16016c1d90b27f86a29455091937fc28",
+      "size": 3489216
     },
     {
-      "path": "files/2b68006a63750d5f-libTiRTC.a",
-      "sha256": "2b68006a63750d5f250139eeeadcf0bc956238aaefbcf94e993585952e265af6",
-      "size": 1442400
+      "path": "files/1df7529d4e54a229-libtirtc_third_tencent_xlog_boost.a",
+      "sha256": "1df7529d4e54a229d339a56cddebd6e74c3e25a906a91318fa2bbab2f6a273ab",
+      "size": 163776
     },
     {
-      "path": "files/3fb1c4d394fe2198-libopencore-amrnb.a",
-      "sha256": "3fb1c4d394fe219891b81a06acbb6c52105d4c222a3ebd158b62b17c019c7a50",
-      "size": 258080
+      "path": "files/1e7451bc17c9ed6e-libtirtc_runtime_foundation_http.a",
+      "sha256": "1e7451bc17c9ed6e445ebcfcd964ea3775838f468b35faec5a4bbff83defb500",
+      "size": 839216
     },
     {
-      "path": "files/5fdf812251e56ab3-libtirtc_runtime_media.a",
-      "sha256": "5fdf812251e56ab31dec70d0993c836d31a13abf3a951a26414151102269b905",
-      "size": 636360
+      "path": "files/226d3d49551352ba-libtirtc_runtime_storage.a",
+      "sha256": "226d3d49551352bab8d35e72609ad5d2b30a831e1c9e0c3af228bee64b6547d3",
+      "size": 756920
     },
     {
-      "path": "files/678b25e630d29f64-libtirtc_runtime_video.a",
-      "sha256": "678b25e630d29f64d7eb191c101889859f6810d496ef02a8c266ef5b34e4b087",
-      "size": 248528
+      "path": "files/24f2b5e8aa939a64-libtirtc_runtime_media.a",
+      "sha256": "24f2b5e8aa939a64eb5ce9b4ee091500eb9a8ba850d77f2303b6d73f2f7091fd",
+      "size": 661176
     },
     {
-      "path": "files/70da522a8521cfb2-libtirtc_third_tencent_xlog.a",
-      "sha256": "70da522a8521cfb20dc0428f2db06aa0a0a6d0ae5bcaa4d0596c0c10e67dd052",
-      "size": 225768
+      "path": "files/4558c48610fc7529-libtirtc_runtime_auth.a",
+      "sha256": "4558c48610fc75292e6eb002336708b6ef45a77e658322ac9d59d77398f47dbe",
+      "size": 134248
     },
     {
-      "path": "files/732c143f07287ab8-libtirtc_runtime_facade.a",
-      "sha256": "732c143f07287ab8760876187b0630c46ea078a6d1aa90660d9c71b390464e51",
-      "size": 1838440
+      "path": "files/60411bbdb8918c8e-libtirtc_runtime_facade.a",
+      "sha256": "60411bbdb8918c8efb88749b23569fcf0b3027706c814b26a8d3b1ff20ebf4ca",
+      "size": 1916176
     },
     {
-      "path": "files/8696459ab55f71f4-libtirtc_runtime_foundation_logging.a",
-      "sha256": "8696459ab55f71f4dcd6d3ad57912cae5c5869384950165a32731acb5081e4bb",
-      "size": 779864
+      "path": "files/60684ed10fee5bb0-libtirtc_third_tencent_xlog.a",
+      "sha256": "60684ed10fee5bb0b456ae8cdaa8dcc09bca288335f7a0096b2b386fe1c0e48d",
+      "size": 225800
     },
     {
-      "path": "files/86b1f37aa62c4a6b-libtirtc_third_tencent_xlog_zstd.a",
-      "sha256": "86b1f37aa62c4a6b6cbc78223b87e7fc14338907c12c1e26d0d8d0d937d8e768",
-      "size": 435808
+      "path": "files/613164cb3e16c5df-libtirtc_runtime_video.a",
+      "sha256": "613164cb3e16c5dfe3be48d1724dfa42ae04e0cf26b8117c09b76c7161753b49",
+      "size": 299544
     },
     {
-      "path": "files/948996b5778d8aca-libtgrtc.dylib",
-      "sha256": "948996b5778d8aca63ca0bf306def344372a8f85a4fc46aa41e5bb0cae601dd3",
+      "path": "files/6f26260995a72c96-libTiRTC.dylib",
+      "sha256": "6f26260995a72c9628454ad548039c7687010ece666fa7b0786b3176f05713d9",
+      "size": 813968
+    },
+    {
+      "path": "files/7d8e2b892a4b529b-libtgrtc.dylib",
+      "sha256": "7d8e2b892a4b529b98735a8f872c813f460921c2446c9a9555de39af8ce61340",
       "size": 2952240
     },
     {
-      "path": "files/9ecc03f747aeeba9-libtirtc_runtime_foundation_http.a",
-      "sha256": "9ecc03f747aeeba9f13819aecf52040b31e30372eb4635046ce9d8a610ea3dbb",
-      "size": 819816
+      "path": "files/827364c854eecb3f-libtirtc_runtime_audio.a",
+      "sha256": "827364c854eecb3fba4ec87eb580afd9e5df9948ce25ce2e9aaf7a6a529ed27c",
+      "size": 271368
     },
     {
-      "path": "files/b63432c81a522693-libTiRTC.dylib",
-      "sha256": "b63432c81a5226936b174e48dcc6ea01b6ee9732d10f016c7236bce0387feeb1",
-      "size": 813808
+      "path": "files/a527617db5e96286-libtirtc_third_tencent_xlog_comm.a",
+      "sha256": "a527617db5e962861329f3d335b95cd0e7485b22210eb8ec818a10034319780c",
+      "size": 97760
     },
     {
-      "path": "files/baf16ea4387b99f3-libtirtc_third_tencent_xlog_comm.a",
-      "sha256": "baf16ea4387b99f381fbabe06be15f6780c7620306e47bf8fd7669878a313ce7",
-      "size": 97696
+      "path": "files/ace634df5bf8d47c-libcrypto.a",
+      "sha256": "ace634df5bf8d47cda46b99bc85178b12df74eb97c22bc08d5149e2c598d3c30",
+      "size": 6819120
     },
     {
-      "path": "files/cbe3e4bdb3ce4232-libssl.a",
-      "sha256": "cbe3e4bdb3ce4232e17fc7710ddfa53d1fb30a888b593ccb4268c6a749a0403e",
-      "size": 1344208
-    },
-    {
-      "path": "files/cdf22fabb516a67c-libtirtc_runtime_media_contract.a",
-      "sha256": "cdf22fabb516a67c31dce90a60e8a7426aa08e87cb46902ccc5c0fe9c544ec0d",
+      "path": "files/b6a787ea8d0e88a5-libtirtc_runtime_media_contract.a",
+      "sha256": "b6a787ea8d0e88a5bcd83fce71b5e07fa30e137a26cdcfe866c0dffe20d0cedf",
       "size": 28200
     },
     {
-      "path": "files/d51950f6aa4f4827-libtirtc_third_tencent_xlog_boost.a",
-      "sha256": "d51950f6aa4f48277599c1ad167ed914991450327a3540cb6c5db4ba2bee9213",
-      "size": 163776
+      "path": "files/be3af19ea110ede6-libopus.a",
+      "sha256": "be3af19ea110ede6f1a0f284e1b06e54b3d8c0d0071e25a1037e11f608e45c6d",
+      "size": 659384
+    },
+    {
+      "path": "files/cfd426d316582aec-libopencore-amrnb.a",
+      "sha256": "cfd426d316582aecc257649a4d6bb498a27194102c8e01da71fa52afcd1ace22",
+      "size": 258080
+    },
+    {
+      "path": "files/d193149f8cd5c3b5-libtirtc_runtime_foundation_logging.a",
+      "sha256": "d193149f8cd5c3b59ffa3d2d0959528a2c64f9cb768aa7d51b0baec65b4cc567",
+      "size": 802568
+    },
+    {
+      "path": "files/d41aea87c8ac5494-libtirtc_runtime_transport.a",
+      "sha256": "d41aea87c8ac5494195129665a0e0db9e65838fc071dab525fabc78401a1ca61",
+      "size": 252736
     },
     {
       "path": "files/e1e240514fc8c7b3-tirtc_media_exports_macos.txt",
@@ -239,14 +229,24 @@
       "size": 6903
     },
     {
-      "path": "files/f50cc998b7813c09-libcrypto.a",
-      "sha256": "f50cc998b7813c09b68465e9b9adb1cb28b864876850c41cf9bc05404d73e067",
-      "size": 6819048
+      "path": "files/e4c577563f5b8a10-libtirtc_third_webrtc_neteq.a",
+      "sha256": "e4c577563f5b8a1029be72161a8995c8b0b63e796af81beff60aa5dca55cad1f",
+      "size": 533352
     },
     {
-      "path": "files/f7023975c5e15e84-tirtc_media_aggregate_anchor.c.o",
-      "sha256": "f7023975c5e15e84f1898075299d13ddcc02d46d7a6adfdf743b4b6b0ba1d915",
-      "size": 528
+      "path": "files/f41c4f54e27f00e6-libssl.a",
+      "sha256": "f41c4f54e27f00e6a33a73804a8e194b68ed1b99cffe470c68b5af25ff8f2563",
+      "size": 1344208
+    },
+    {
+      "path": "files/f6308bab352b76a2-libTiRTC.a",
+      "sha256": "f6308bab352b76a23c4310b99691f3c4075df6cee61c795e43c27c3203efdc1e",
+      "size": 1442760
+    },
+    {
+      "path": "files/fbb5f807bd020c9f-libtirtc_third_tencent_xlog_zstd.a",
+      "sha256": "fbb5f807bd020c9fe387e97bc986a4f7bcbfccfa33e848a0ff404a389c5eb1ff",
+      "size": 435808
     }
   ],
   "library_directories": [],
@@ -263,21 +263,21 @@
   "toolchain": {
     "ar": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ar",
     "build_type": "Release",
-    "c_flags": "-O3 -DNDEBUG -fPIC -fvisibility=hidden -ffunction-sections -fdata-sections -arch arm64 -Werror=unguarded-availability-new -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk -mmacosx-version-min=11.5",
+    "c_flags": "-O3 -DNDEBUG -fPIC -fvisibility=hidden -ffunction-sections -fdata-sections -arch arm64 -Werror=unguarded-availability-new -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -mmacosx-version-min=11.5",
     "cc": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang",
     "cmake_generator": "Ninja",
     "cmake_version": "4.2.3",
     "compiler_id": "AppleClang",
     "compiler_target": "",
-    "compiler_version": "21.0.0.21000334",
+    "compiler_version": "21.0.0.21000503",
     "cxx": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++",
-    "cxx_flags": "-O3 -DNDEBUG -fPIC -fvisibility=hidden -ffunction-sections -fdata-sections -arch arm64 -Werror=unguarded-availability-new -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk -mmacosx-version-min=11.5",
+    "cxx_flags": "-O3 -DNDEBUG -fPIC -fvisibility=hidden -ffunction-sections -fdata-sections -arch arm64 -Werror=unguarded-availability-new -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -mmacosx-version-min=11.5",
     "deployment_target": "11.5",
-    "ld_flags": "-fPIC -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk -mmacosx-version-min=11.5",
+    "ld_flags": "-fPIC -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk -mmacosx-version-min=11.5",
     "make": "/usr/bin/make",
     "nm": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/nm",
     "ranlib": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ranlib",
-    "sdk_sysroot": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk",
+    "sdk_sysroot": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.3.sdk",
     "strip": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip",
     "toolchain_file": "",
     "toolchain_file_sha256": ""

@@ -1,39 +1,6 @@
 package native
 
-import (
-	"testing"
-	"time"
-)
-
-func TestDestroyAfterTerminalUsesBoundedBackoff(t *testing.T) {
-	now := time.Unix(0, 0)
-	calls := 0
-	code := destroyAfterTerminalWithClock(func() int32 {
-		calls++
-		return errorInUse
-	}, func() time.Time { return now }, func(delay time.Duration) { now = now.Add(delay) })
-	if code != errorInUse || calls < 2 || calls > 120 {
-		t.Fatalf("bounded destroy result code=%d calls=%d", code, calls)
-	}
-	if elapsed := now.Sub(time.Unix(0, 0)); elapsed > 2*time.Second {
-		t.Fatalf("bounded destroy exceeded deadline: %v", elapsed)
-	}
-}
-
-func TestDestroyAfterTerminalRecoversFromTransientInUse(t *testing.T) {
-	now := time.Unix(0, 0)
-	calls := 0
-	code := destroyAfterTerminalWithClock(func() int32 {
-		calls++
-		if calls < 3 {
-			return errorInUse
-		}
-		return 0
-	}, func() time.Time { return now }, func(delay time.Duration) { now = now.Add(delay) })
-	if code != 0 || calls != 3 {
-		t.Fatalf("transient destroy result code=%d calls=%d", code, calls)
-	}
-}
+import "testing"
 
 func TestStopAndDestroyCloudStorageRecordingTaskCopiesPathBeforeDestroy(t *testing.T) {
 	const wantPath = "/tmp/tirtc-cloud_storage/recording with spaces and utf8-录制.mp4"

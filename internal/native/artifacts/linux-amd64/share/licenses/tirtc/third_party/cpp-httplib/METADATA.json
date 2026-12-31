@@ -10,7 +10,7 @@
   },
   "source": {
     "root": "src",
-    "tree_sha256": "96a3b4cc635aaebbe25fb23e0cca245504e0c3c3814b2cc04cf553b968626868"
+    "tree_sha256": "1ab80ab01a710336741793e619754e0a9366c9ca2746b087b3ea3a9a3b36b7f1"
   },
   "licenses": [
     {
@@ -24,6 +24,8 @@
     "Retain bounded client SSL-connect/ready-wait failure facts before SSL cleanup, using non-consuming error-queue peek and preserved errno; distinguish descriptor-limit rejection from syscall errors without changing handshake, certificate verification, timeout, or retry behavior.",
     "Retain bounded original client DNS, first/last numeric target and socket/TCP/TLS/I-O/protocol observations at their existing return branches before cleanup; preserve errno/Winsock and only peek the SSL error queue. Fixed progress/timing and Hello observations do not alter request acceptance, trust, retry, timeout, or return decisions; no portable socket counters are claimed.",
     "Allow the owning synchronous Runtime HTTP request to supply its cancellation flag to TLS connection readiness waits. Poll that flag within the original wait deadline, without a watcher thread or socket ownership transfer; report explicit cancellation separately from SSL timeout, trust and transport failures.",
-    "Allow each client Request to disable the SSLPeerCouldBeClosed_ written-request retry. Preserve the upstream default for all other requests; Runtime reusable cloud-storage POST requests return that failure to their existing owner retry budget."
+    "Allow each client Request to disable the SSLPeerCouldBeClosed_ written-request retry. Preserve the upstream default for all other requests; Runtime reusable cloud-storage POST requests return that failure to their existing owner retry budget.",
+    "Before reusing an open client TLS socket in ClientImpl::send_, run a bounded non-blocking SSL_peek keep-alive probe when the socket or SSL buffer has pending readable bytes. Drain post-handshake TLS control records (such as TLS 1.3 NewSessionTicket) while preserving blocking mode and errno, and close/reconnect before writing request bytes if close_notify, peer EOF, unexpected unread application data, or an SSL error is observed; does not alter SIGPIPE handling, public API, or upper-layer write retry.",
+    "Extend the 25ms connection_cancellation_ slice polling pattern from TLS handshake waits to TCP connect readiness (wait_until_socket_is_ready) and client SocketStream/SSLSocketStream read/write readiness checks while preserving original deadlines, diagnostics, keep-alive probe, and SIGPIPE protections."
   ]
 }

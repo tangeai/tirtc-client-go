@@ -4,8 +4,10 @@
   "version": "rapid_kit-customized-bce80dcd",
   "kind": "source",
   "upstream": {
-    "branch": "rapid_kit-customized",
-    "revision": "bce80dcd2ccefc8239d5152eb5ec335e0c712743"
+    "url": "https://github.com/Tencent/mars",
+    "revision": "2d7cb77632b1328a572cc6c48dac6cf0ce0e7b24",
+    "customized_branch": "rapid_kit-customized",
+    "customized_revision": "bce80dcd2ccefc8239d5152eb5ec335e0c712743"
   },
   "official_upstream": {
     "url": "https://github.com/Tencent/mars",

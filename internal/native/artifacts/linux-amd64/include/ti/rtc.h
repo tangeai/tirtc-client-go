@@ -339,8 +339,10 @@ TI_API TiError TI_CALL tirtc_conn_start_raw_dump(TiRtcConn* connection,
                                                  const TiRtcRawDumpOptions* options,
                                                  TiRawDump** out_dump);
 TI_API TiError TI_CALL tirtc_conn_subscribe_audio(TiRtcConn* connection, uint8_t stream_id);
+/* Stops local receive. If the connection is offline, no remote unsubscribe is required. */
 TI_API TiError TI_CALL tirtc_conn_unsubscribe_audio(TiRtcConn* connection, uint8_t stream_id);
 TI_API TiError TI_CALL tirtc_conn_subscribe_video(TiRtcConn* connection, uint8_t stream_id);
+/* Stops local receive. If the connection is offline, no remote unsubscribe is required. */
 TI_API TiError TI_CALL tirtc_conn_unsubscribe_video(TiRtcConn* connection, uint8_t stream_id);
 TI_API TiError TI_CALL tirtc_conn_request_video_key_frame(TiRtcConn* connection, uint8_t stream_id);
 /*

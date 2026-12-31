@@ -8,45 +8,8 @@ import "C"
 
 import (
 	"runtime/cgo"
-	"time"
 	"unsafe"
 )
-
-const errorInUse int32 = 6026
-
-func destroyAfterTerminal(destroy func() int32) int32 {
-	return destroyAfterTerminalWithClock(destroy, time.Now, time.Sleep)
-}
-
-func destroyAfterTerminalWithClock(
-	destroy func() int32,
-	now func() time.Time,
-	sleep func(time.Duration),
-) int32 {
-	deadline := now().Add(2 * time.Second)
-	backoff := time.Millisecond
-	for {
-		code := destroy()
-		if code != errorInUse {
-			return code
-		}
-		if !now().Before(deadline) {
-			return code
-		}
-		remaining := deadline.Sub(now())
-		delay := backoff
-		if delay > remaining {
-			delay = remaining
-		}
-		sleep(delay)
-		if backoff < 20*time.Millisecond {
-			backoff *= 2
-			if backoff > 20*time.Millisecond {
-				backoff = 20 * time.Millisecond
-			}
-		}
-	}
-}
 
 type CloudStorage struct {
 	ptr *C.TiCloudStorage
@@ -177,9 +140,7 @@ func (r *CloudStorageListRequest) Ranges() ([]CloudStorageRange, int32) {
 	return ranges, code
 }
 func (r *CloudStorageListRequest) Close() int32 {
-	code := destroyAfterTerminal(func() int32 {
-		return int32(C.ti_cloud_storage_recording_request_destroy(r.ptr))
-	})
+	code := int32(C.ti_cloud_storage_recording_request_destroy(r.ptr))
 	if code == 0 {
 		r.ptr = nil
 		r.handle.Delete()
@@ -244,9 +205,7 @@ func (r *CloudStorageRecordingDaysRequest) Cancel() int32 {
 	return int32(C.ti_cloud_storage_recording_days_request_cancel(r.ptr))
 }
 func (r *CloudStorageRecordingDaysRequest) Close() int32 {
-	code := destroyAfterTerminal(func() int32 {
-		return int32(C.ti_cloud_storage_recording_days_request_destroy(r.ptr))
-	})
+	code := int32(C.ti_cloud_storage_recording_days_request_destroy(r.ptr))
 	if code == 0 {
 		r.ptr = nil
 		r.handle.Delete()
@@ -537,9 +496,7 @@ func (t *CloudStorageExportTask) Report() (CloudStorageExportReport, int32) {
 	return result, code
 }
 func (t *CloudStorageExportTask) Close() int32 {
-	code := destroyAfterTerminal(func() int32 {
-		return int32(C.ti_cloud_storage_export_task_destroy(t.ptr))
-	})
+	code := int32(C.ti_cloud_storage_export_task_destroy(t.ptr))
 	if code == 0 {
 		t.ptr = nil
 		t.handle.Delete()

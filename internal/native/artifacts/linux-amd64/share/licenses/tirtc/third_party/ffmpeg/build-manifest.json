@@ -2,19 +2,19 @@
   "artifacts": [
     {
       "path": "lib/libavcodec.a",
-      "sha256": "ace279593f49dbdde04b17730893c2fff61042ff9fffaf4301a7a2b25640c885"
+      "sha256": "9117c84ca6d4d71c9bb0f4510395f2317d1d2eaa44e05c51b079ebff8d87fa96"
     },
     {
       "path": "lib/libavformat.a",
-      "sha256": "5508e478d370702a6bfac97923160fdcb611e3cbacc25ee49e8886e100dd4ec3"
+      "sha256": "78bab529d4bd30c4dc4815f80c7e273a8b96136e027c2141fc7567157d2b6103"
     },
     {
       "path": "lib/libavutil.a",
-      "sha256": "b4c3ca4897ff1dd5b86bcf29e9641b34ffc7e0432ded0d9344376004ff251156"
+      "sha256": "526fdf2c415389639e27fefc40f204b9d67cdf70e1bcf328099bb0ee5956298c"
     },
     {
       "path": "lib/libswresample.a",
-      "sha256": "790bab39353b237e52041bb2b086b33d4eb8b11a337c70f7db8e8ec6e4adc1c4"
+      "sha256": "93832c7e62768d14ed5a2061b95f9d01268e0a2a530c3772782915501cadae47"
     },
     {
       "path": "lib/libswscale.a",
@@ -52,7 +52,7 @@
     ]
   },
   "configuration": "--prefix=/ --disable-autodetect --disable-shared --enable-static --enable-pic --disable-programs --disable-doc --disable-everything --enable-small --enable-avcodec --enable-avutil --enable-swresample --enable-swscale --disable-avdevice --disable-avfilter --enable-avformat --disable-network --disable-protocols --disable-demuxers --disable-muxers --disable-filters --disable-bsfs --disable-indevs --disable-outdevs --disable-hwaccels --disable-bzlib --disable-iconv --disable-lzma --disable-sdl2 --disable-xlib --disable-zlib --disable-appkit --disable-audiotoolbox --disable-avfoundation --disable-coreimage --disable-metal --disable-securetransport --disable-videotoolbox --disable-vulkan --disable-debug --enable-muxer=mp4 --enable-protocol=file --enable-decoder=h264 --enable-decoder=hevc --enable-decoder=mjpeg --enable-decoder=aac --enable-decoder=amrnb --enable-decoder=opus --enable-encoder=mjpeg --enable-encoder=aac --enable-parser=h264 --enable-parser=hevc --arch=x86_64 --target-os=linux --disable-x86asm --pkg-config=/usr/bin/false --cc=/usr/bin/clang-21 --cxx=/usr/bin/clang++-21 --ar=/usr/bin/ar --ranlib=/usr/bin/ranlib --strip=/usr/bin/strip --nm=/usr/bin/nm --extra-cflags='-O3 -DNDEBUG -fPIC -fvisibility=hidden -ffunction-sections -fdata-sections -Os' --extra-ldflags='-fPIC -Wl,--gc-sections'",
-  "fingerprint": "cd9ef871bc81f9ff49d3eab97ef62336190b0e4cf337f6e9d07934cc88220675",
+  "fingerprint": "16711eebea8367c1ce99f75e55b64335501d716e87988a2d8e0b5ee465be268a",
   "libraries": [
     "avformat",
     "avcodec",
@@ -66,14 +66,14 @@
   "platform": "linux-x64",
   "profile_sha256": "bf5a4308b0e8fd168a760da022e949bda0c3654fe03c2efcdf864fb5347b4108",
   "schema_version": 2,
-  "source_tree_sha256": "5ba0a8cd7eb681f81b46166bed91507b100e46de3fa473b8c7ed80fc921c8829",
+  "source_tree_sha256": "183051736b683c15ac9e34ae1f4e164530a4778fa91c5e1aa6ef3a9beda3c8ae",
   "toolchain": {
     "ar": "/usr/bin/ar",
     "build_type": "Release",
     "c_flags": "-O3 -DNDEBUG -fPIC -fvisibility=hidden -ffunction-sections -fdata-sections",
     "cc": "/usr/bin/clang-21",
     "cmake_generator": "Ninja",
-    "cmake_version": "4.4.5",
+    "cmake_version": "4.5.2",
     "compiler_id": "Clang",
     "compiler_target": "",
     "compiler_version": "21.1.8",
